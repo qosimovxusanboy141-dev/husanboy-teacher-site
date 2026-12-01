@@ -1442,6 +1442,10 @@
       }
     }
   </style>
+  <!-- Live Mentor + Book Hub -->
+  <link rel="preload" as="image" href="assets/hub3d/still-I-1280.jpg" fetchpriority="high">
+  <link rel="stylesheet" href="hub/hub.css">
+  <link rel="stylesheet" href="hub3d/hub3d.css">
 </head>
 <body>
 
@@ -1523,6 +1527,122 @@
   </div>
 
   <!-- ================= 2. SWISS EDITORIAL HERO ================= -->
+  <!-- ===================== LIVE MENTOR + INTERACTIVE OPEN-BOOK HUB ===================== -->
+  <section class="bh" id="bookhub" data-mode="mentor" aria-label="Jonli ustoz va interaktiv kitob">
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+      <symbol id="bh-ic-book" viewBox="0 0 24 24"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></symbol>
+      <symbol id="bh-ic-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/></symbol>
+      <symbol id="bh-ic-read" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></symbol>
+      <symbol id="bh-ic-pen" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></symbol>
+      <symbol id="bh-ic-layers" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></symbol>
+      <symbol id="bh-ic-mic" viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v3"/></symbol>
+      <symbol id="bh-ic-head" viewBox="0 0 24 24"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1v-6h3zM3 19a2 2 0 0 0 2 2h1v-6H3z"/></symbol>
+      <symbol id="bh-ic-zap" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></symbol>
+      <symbol id="bh-ic-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol>
+      <symbol id="bh-ic-qr" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h3v3h-3zM20 14v.01M14 20h.01M17 20h4v-3"/></symbol>
+      <symbol id="bh-ic-send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4z"/><path d="M22 2 11 13"/></symbol>
+      <symbol id="bh-ic-left" viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></symbol>
+      <symbol id="bh-ic-right" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+      <symbol id="bh-ic-chl" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+      <symbol id="bh-ic-chr" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+      <symbol id="bh-ic-flame" viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.4-.5-2-1-3-1.1-2.1-.2-4 2-6 .5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.2.4-2.3 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></symbol>
+      <symbol id="bh-ic-ext" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    </svg>
+
+    <div class="bh-bg bh-bg-mentor" aria-hidden="true"></div>
+    <div class="bh-bg bh-bg-book" aria-hidden="true"></div>
+    <div class="bh-bg-wash" aria-hidden="true"></div>
+
+    <img class="bh-p3d" src="assets/hub3d/still-I-1280.jpg" alt="" aria-hidden="true" fetchpriority="high" decoding="async">
+    <div class="bh-frame">
+      <div class="bh-frame-mask">
+        <img class="bh-layer bh-poster" src="assets/hub/mentor-poster.webp" width="720" height="1280" alt="Husanboy Teacher — jonli ustoz" loading="lazy" decoding="async">
+        <video class="bh-layer bh-v bh-va" muted playsinline preload="none" disablepictureinpicture aria-hidden="true"></video>
+        <video class="bh-layer bh-bookv" muted playsinline preload="none" disablepictureinpicture aria-hidden="true"></video>
+        <canvas class="bh-layer bh-rev" width="480" height="853" aria-hidden="true"></canvas>
+        <img class="bh-layer bh-still" data-src="assets/hub/book-open.webp" width="720" height="1280" alt="" decoding="async">
+      </div>
+      <div class="bh-spread" aria-live="polite"></div>
+    </div>
+
+    <canvas class="bh-dust" aria-hidden="true"></canvas>
+
+    <!-- mentor-mode UI -->
+    <div class="bh-ui">
+      <div class="bh-xp bh-glass" aria-label="Sizning XP va streak">
+        <span><svg class="bh-i bh-flame"><use href="#bh-ic-flame"/></svg><b data-bh-streak>0</b> kun</span>
+        <span><svg class="bh-i bh-bolt"><use href="#bh-ic-zap"/></svg><b data-bh-xp>0</b> XP</span>
+      </div>
+
+      <nav class="bh-side bh-side-l" aria-label="Bo‘limlar">
+        <p class="bh-side-h">Bo‘limlar</p>
+        <button class="bh-card bh-glass" type="button" data-go="0L"><span class="bh-card-ic"><svg class="bh-i"><use href="#bh-ic-award"/></svg></span><span><span class="bh-card-t">IELTS 8+ &amp; Multilevel</span><span class="bh-card-s">7 ta flagship dastur</span></span></button>
+        <button class="bh-card bh-glass" type="button" data-go="0R"><span class="bh-card-ic"><svg class="bh-i"><use href="#bh-ic-read"/></svg></span><span><span class="bh-card-t">A1–C1 Reading bazasi</span><span class="bh-card-s">60 ta interaktiv matn</span></span></button>
+        <button class="bh-card bh-glass" type="button" data-go="1L"><span class="bh-card-ic"><svg class="bh-i"><use href="#bh-ic-pen"/></svg></span><span><span class="bh-card-t">Writing &amp; Essay Lab</span><span class="bh-card-s">Task 1 / Task 2 shablonlari</span></span></button>
+        <button class="bh-card bh-glass" type="button" data-go="2L"><span class="bh-card-ic"><svg class="bh-i"><use href="#bh-ic-mic"/></svg></span><span><span class="bh-card-t">Speaking · 40 savol</span><span class="bh-card-s">Namuna javoblar va ovozli mashq</span></span></button>
+      </nav>
+
+      <nav class="bh-side bh-side-r" aria-label="Laboratoriya">
+        <p class="bh-side-h">Laboratoriya</p>
+        <button class="bh-card bh-glass" type="button" data-go="1R"><span class="bh-card-ic"><svg class="bh-i"><use href="#bh-ic-layers"/></svg></span><span><span class="bh-card-t">Grammar &amp; 12 zamon</span><span class="bh-card-s">Interaktiv trenajyor</span></span></button>
+        <button class="bh-card bh-glass" type="button" data-go="2R"><span class="bh-card-ic"><svg class="bh-i"><use href="#bh-ic-head"/></svg></span><span><span class="bh-card-t">Listening &amp; Dictation</span><span class="bh-card-s">Audio diktant va transkripsiya</span></span></button>
+        <button class="bh-card bh-glass" type="button" data-go="3L"><span class="bh-card-ic"><svg class="bh-i"><use href="#bh-ic-zap"/></svg></span><span><span class="bh-card-t">Word Sprint · 60s</span><span class="bh-card-s">Tezkor lug‘at o‘yini</span></span></button>
+        <button class="bh-card bh-glass" type="button" data-go="3R"><span class="bh-card-ic"><svg class="bh-i"><use href="#bh-ic-target"/></svg></span><span><span class="bh-card-t">Daraja testi &amp; ball</span><span class="bh-card-s">15 daqiqalik diagnostika</span></span></button>
+      </nav>
+
+      <div class="bh-dock">
+        <span class="bh-eyebrow bh-glass"><i></i>Jonli ustoz · 5 varoqli interaktiv kitob</span>
+        <div class="bh-rail" aria-label="Tezkor bo‘limlar">
+          <button class="bh-chip bh-glass" type="button" data-go="0L"><span class="bh-card-ic"><svg class="bh-i"><use href="#bh-ic-award"/></svg></span>IELTS 8+</button>
+          <button class="bh-chip bh-glass" type="button" data-go="0R"><span class="bh-card-ic"><svg class="bh-i"><use href="#bh-ic-read"/></svg></span>Reading</button>
+          <button class="bh-chip bh-glass" type="button" data-go="1L"><span class="bh-card-ic"><svg class="bh-i"><use href="#bh-ic-pen"/></svg></span>Writing</button>
+          <button class="bh-chip bh-glass" type="button" data-go="1R"><span class="bh-card-ic"><svg class="bh-i"><use href="#bh-ic-layers"/></svg></span>12 Zamon</button>
+          <button class="bh-chip bh-glass" type="button" data-go="2L"><span class="bh-card-ic"><svg class="bh-i"><use href="#bh-ic-mic"/></svg></span>Speaking</button>
+          <button class="bh-chip bh-glass" type="button" data-go="2R"><span class="bh-card-ic"><svg class="bh-i"><use href="#bh-ic-head"/></svg></span>Listening</button>
+          <button class="bh-chip bh-glass" type="button" data-go="3L"><span class="bh-card-ic"><svg class="bh-i"><use href="#bh-ic-zap"/></svg></span>Word Sprint</button>
+          <button class="bh-chip bh-glass" type="button" data-go="4L"><span class="bh-card-ic"><svg class="bh-i"><use href="#bh-ic-qr"/></svg></span>QR Kabinet</button>
+        </div>
+        <div class="bh-ctas">
+          <button class="bh-btn bh-btn-main" type="button" data-bh-open><svg class="bh-i"><use href="#bh-ic-book"/></svg>Kitobni ochish</button>
+          <button class="bh-btn bh-btn-alt bh-glass" type="button" data-bh-free><svg class="bh-i"><use href="#bh-ic-target"/></svg>Bepul 1-dars / Daraja testi</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- book-mode UI -->
+    <div class="bh-bookui">
+      <button class="bh-back" type="button" data-bh-close><svg class="bh-i"><use href="#bh-ic-left"/></svg>Akademiyaga qaytish</button>
+      <div class="bh-xp bh-xp-b bh-glass" aria-hidden="true">
+        <span><svg class="bh-i bh-flame"><use href="#bh-ic-flame"/></svg><b data-bh-streak>0</b></span>
+        <span><svg class="bh-i bh-bolt"><use href="#bh-ic-zap"/></svg><b data-bh-xp>0</b> XP</span>
+      </div>
+      <p class="bh-hint">Varaqlash uchun suring</p>
+      <div class="bh-nav">
+        <button class="bh-icbtn" type="button" data-bh-prev aria-label="Oldingi varoq"><svg class="bh-i"><use href="#bh-ic-chl"/></svg></button>
+        <div class="bh-dots" role="tablist" aria-label="Varoqlar"></div>
+        <button class="bh-icbtn" type="button" data-bh-next aria-label="Keyingi varoq"><svg class="bh-i"><use href="#bh-ic-chr"/></svg></button>
+      </div>
+    </div>
+    <button class="bh-skip" type="button" data-bh-skip>O‘tkazib yuborish</button>
+    <div class="bh-flash" aria-hidden="true"></div>
+  </section>
+
+  <!-- full-screen practice console -->
+  <div class="bhc" role="dialog" aria-modal="true" aria-labelledby="bhc-title" aria-hidden="true">
+    <header class="bhc-top">
+      <button class="bhc-back" type="button" data-bhc-close><svg class="bh-i" style="width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><use href="#bh-ic-left"/></svg>Akademiyaga qaytish</button>
+      <div class="bhc-h"><div class="bhc-k"></div><h2 class="bhc-t" id="bhc-title"></h2></div>
+      <div class="bh-xp bhc-xp" aria-hidden="true">
+        <span><svg class="bh-i bh-flame" style="width:16px;height:16px;fill:none;stroke:#f59e0b;stroke-width:1.8"><use href="#bh-ic-flame"/></svg><b data-bh-streak>0</b></span>
+        <span><svg class="bh-i bh-bolt" style="width:16px;height:16px;fill:none;stroke:#10b981;stroke-width:1.8"><use href="#bh-ic-zap"/></svg><b data-bh-xp>0</b> XP</span>
+      </div>
+      <a class="bhc-ext" href="#" target="_blank" rel="noopener" hidden><svg style="width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round"><use href="#bh-ic-ext"/></svg><span>Yangi oynada</span></a>
+    </header>
+    <nav class="bhc-tabs" aria-label="Bo‘lim ichidagi mashqlar"></nav>
+    <main class="bhc-main"></main>
+  </div>
+  <!-- =================== /LIVE MENTOR + INTERACTIVE OPEN-BOOK HUB =================== -->
+
   <section class="hero" id="top">
     <div class="container">
       <div class="hero-grid">
@@ -1889,6 +2009,19 @@
           <a href="library/writing/upper-intermediate.html">Writing Upper-Intermediate</a>
         </div>
       </nav>
+      <section class="ht-author" aria-label="Muallif">
+        <div class="ht-author-ph"><img src="./teacher-portrait.jpg" width="640" height="780" alt="Qosimov Husanboy Madaminjon o‘g‘li" loading="lazy" decoding="async"></div>
+        <div class="ht-author-tx">
+          <div class="ht-author-k">Muallif</div>
+          <div class="ht-author-nm">Qosimov Husanboy Madaminjon o‘g‘li</div>
+          <div class="ht-author-ct">
+            <a href="https://t.me/Qosimov_Xusanboy" target="_blank" rel="noopener">Telegram: @Qosimov_Xusanboy</a>
+            <a href="https://www.instagram.com/xusanboy__qosimov" target="_blank" rel="noopener">Instagram: xusanboy__qosimov</a>
+            <a href="tel:+998889977746">Tel: +998 88 997 77 46</a>
+          </div>
+          <div class="ht-author-cp">© Husanboy Teacher. Barcha materiallar muallifga tegishli — ruxsatsiz nusxalash va tarqatish taqiqlanadi.</div>
+        </div>
+      </section>
     </div>
   </footer>
 
@@ -1919,7 +2052,7 @@
       if (btn) btn.innerHTML = dark ? SVG_SUN : SVG_MOON;
       const meta = document.getElementById('meta-theme-color');
       if (meta) meta.setAttribute('content', dark ? '#09090b' : '#fafafa');
-      document.querySelectorAll('#hub-stage iframe').forEach(fr => {
+      document.querySelectorAll('#hub-stage iframe, .bhc-main iframe').forEach(fr => {
         try { fr.contentWindow?.postMessage({ type: 'HT_THEME', theme: dark ? 'dark' : 'light' }, '*'); } catch (_) {}
       });
     }
@@ -2152,5 +2285,8 @@
   <script src="data/reference.js"></script>
   <script src="data/extra_modules.js"></script>
   <script src="app.js"></script>
+  <script src="hub3d/vendor/gsap.min.js" defer></script>
+  <script type="module" src="hub3d/hub3d.js"></script>
+  <script nomodule src="hub/hub.js" defer></script>
 </body>
 </html>
