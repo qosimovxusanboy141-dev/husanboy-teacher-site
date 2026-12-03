@@ -358,7 +358,7 @@ const D={"V":{"A1-1":["A1","Oila va odamlar","Family and people",[["mother","ona
 const V=D.V,GR=D.G,DAYS=D.D;
 const store={get(k,d){try{const v=localStorage.getItem('enzo-ts-v1-'+k);return v===null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('enzo-ts-v1-'+k,JSON.stringify(v))}catch(e){}}};
 const KEYS=['name','res','prep','err','unlock','unlockAll','pin','done'];
-let S={name:String(store.get('name','')).replace(/[<>&"]/g,''),res:store.get('res',{}),prep:store.get('prep',{}),err:store.get('err',{}),unlock:store.get('unlock',{}),unlockAll:store.get('unlockAll',false),pin:store.get('pin',''),done:store.get('done',{})};
+let S={name:String(store.get('name','')).replace(/[<>&"]/g,''),res:store.get('res',{}),prep:store.get('prep',{}),err:store.get('err',{}),unlock:store.get('unlock',{}),unlockAll:true,pin:store.get('pin',''),done:store.get('done',{})};
 const save=()=>KEYS.forEach(k=>store.set(k,S[k]));
 const main=$('main'),dock=$('dock'),nextBtn=$('next'),topbar=$('topbar');
 
@@ -388,7 +388,7 @@ const wordTitle=d=>{const c=d.v.length?d.v:d.tv;return c.slice(0,3).map(u=>V[u][
 const resK={v:(n,p)=>'v:'+n+':'+p,g:n=>'g:'+n};
 const passed=k=>!!(S.res[k]&&S.res[k].pass);
 function dayDone(n){if(S.done[n])return true;const I=dayInfo(n);const vOk=I.vparts.every(p=>passed(resK.v(n,p.id)));const gOk=!I.gcount||passed(resK.g(n));return(I.vparts.length||I.gcount)?(vOk&&gOk):false}
-const unlocked=n=>S.unlockAll||n===1||!!S.unlock[n]||dayDone(n-1);
+const unlocked=()=>true;
 const curDay=()=>{for(let n=1;n<=450;n++)if(!dayDone(n))return n;return 450};
 
 /* ---------- ui helpers ---------- */
@@ -496,7 +496,7 @@ function dayView(n){
   main.innerHTML=h;
   if($('mk'))$('mk').onclick=()=>{S.done[n]=1;save();home()};
   if($('vprep'))$('vprep').onclick=()=>vprep(n);
-  main.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{if(!S.prep[n]&&I.vparts[0].words){toast('Avval tayyorgarlikni bajaring.');return}vexam(n,b.dataset.p)});
+  main.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>vexam(n,b.dataset.p));
   if($('gprep'))$('gprep').onclick=()=>gprep(n);
   if($('gex'))$('gex').onclick=()=>gexam(n);
 }
@@ -595,7 +595,7 @@ function teacher(){
     $('ua').onclick=()=>{S.unlockAll=!S.unlockAll;save();panel()};
     $('ex').value=JSON.stringify({res:S.res,prep:S.prep,err:S.err,unlock:S.unlock,done:S.done,name:S.name});
     $('im').onclick=()=>{try{const o=JSON.parse($('ex').value);if(!o||typeof o.res!=='object')throw 0;['res','prep','err','unlock','done'].forEach(k=>{if(o[k]&&typeof o[k]==='object')S[k]=o[k]});if(typeof o.name==='string')S.name=o.name.replace(/[<>&"]/g,'').slice(0,24);save();toast('Tiklandi')}catch(e){toast('Matn noto‘g‘ri')}};
-    let armed=false;$('rs').onclick=()=>{if(!armed){armed=true;$('rs').textContent='Aniqmi? Yana bosing — hammasi o‘chadi';return}S.res={};S.prep={};S.err={};S.unlock={};S.done={};S.unlockAll=false;save();home()};
+    let armed=false;$('rs').onclick=()=>{if(!armed){armed=true;$('rs').textContent='Aniqmi? Yana bosing — hammasi o‘chadi';return}S.res={};S.prep={};S.err={};S.unlock={};S.done={};S.unlockAll=true;save();home()};
     $('cp').onclick=()=>{S.pin='';save();gate()};
   };
   gate();
