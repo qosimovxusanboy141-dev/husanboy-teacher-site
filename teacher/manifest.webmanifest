@@ -1,0 +1,11 @@
+{
+  "name": "Enzo Academy — Ustoz Ilovasi",
+  "short_name": "Enzo Ustoz",
+  "description": "Enzo Academy ustozlari uchun guruh nazorati, tezkor davomat, dars kuni va bonus ball ilovasi.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#EEF2F8",
+  "theme_color": "#0B2A4A",
+  "lang": "uz",
+  "icons": [{ "src": "../app-icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }]
+}
