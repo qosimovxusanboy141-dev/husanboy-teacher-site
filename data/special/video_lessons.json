@@ -1,0 +1,718 @@
+{
+  "version": 2,
+  "updatedAt": "2026-12-07T02:34:23.173Z",
+  "protectContent": true,
+  "totalVideos": 88,
+  "levels": {
+    "A1": 21,
+    "A2": 20,
+    "B1": 22,
+    "B2": 25
+  },
+  "lessons": [
+    {
+      "code": "G01",
+      "level": "A1",
+      "title": "To be: am / is / are",
+      "duration": "1:43",
+      "durationSec": 103,
+      "file_id": "BAACAgIAAxkDAANwaxKyueEpyeMa9LXeKyhAkiT93MMAAuyvAAKw0JlIwVFEzxjFSk89BA"
+    },
+    {
+      "code": "G02",
+      "level": "A1",
+      "title": "There is / There are",
+      "duration": "1:59",
+      "durationSec": 119,
+      "file_id": "BAACAgIAAxkDAANxaxKyxligC1HI5E4_V5GFJ_YwVKQAAu2vAAKw0JlIbabx74dJVvY9BA"
+    },
+    {
+      "code": "G03",
+      "level": "A1",
+      "title": "Can / Can't",
+      "duration": "1:46",
+      "durationSec": 106,
+      "file_id": "BAACAgIAAxkDAANyaxKy0Kpbk_L2tW7MVL_1XcTI60MAAu6vAAKw0JlIpVqHvWsb6c89BA"
+    },
+    {
+      "code": "G04",
+      "level": "A1",
+      "title": "Imperative, Let's va takliflar",
+      "duration": "1:35",
+      "durationSec": 95,
+      "file_id": "BAACAgIAAxkDAANzaxKy1oggWHBVxM8ITOJHLok_H1oAAu-vAAKw0JlIzRWmZFAGx4g9BA"
+    },
+    {
+      "code": "G05",
+      "level": "A1",
+      "title": "Question words",
+      "duration": "1:43",
+      "durationSec": 103,
+      "file_id": "BAACAgIAAxkDAAN0axKy39ORmkutznS5YHkHraTj-Q0AAvKvAAKw0JlII69oGyRE1gM9BA"
+    },
+    {
+      "code": "G06",
+      "level": "A1",
+      "title": "Ko'plik otlar va 's egalik",
+      "duration": "1:40",
+      "durationSec": 100,
+      "file_id": "BAACAgIAAxkDAAN1axKy5cNhbuSFVosFEP60NzzdDeYAAvOvAAKw0JlI93geOzK-xRg9BA"
+    },
+    {
+      "code": "G07",
+      "level": "A1",
+      "title": "Articles: a / an / the",
+      "duration": "1:45",
+      "durationSec": 105,
+      "file_id": "BAACAgIAAxkDAAN2axKy61R1ETkpIhx-2XU2I9kZpl8AAvSvAAKw0JlIicAZ87Ul3KQ9BA"
+    },
+    {
+      "code": "G08",
+      "level": "A1",
+      "title": "Pronouns va possessives",
+      "duration": "1:32",
+      "durationSec": 92,
+      "file_id": "BAACAgIAAxkDAAN3axKy8VLqXpoHBomRO2W8NlRRxbwAAvWvAAKw0JlI9rTItpAcnns9BA"
+    },
+    {
+      "code": "G09",
+      "level": "A1",
+      "title": "Prepositions: in / on / at",
+      "duration": "1:35",
+      "durationSec": 95,
+      "file_id": "BAACAgIAAxkDAAN4axKy9wABxaL5TJlxvwbVTtZn79xLAAL3rwACsNCZSNFKbvi4OA4FPQQ"
+    },
+    {
+      "code": "G10",
+      "level": "A1",
+      "title": "Have got va has got",
+      "duration": "1:29",
+      "durationSec": 89,
+      "file_id": "BAACAgIAAxkDAAN5axKy_UkcxXzvpCwKbPAsNlW4X5gAAvmvAAKw0JlICIcKLguOSSo9BA"
+    },
+    {
+      "code": "G11",
+      "level": "A1",
+      "title": "Present Simple",
+      "duration": "2:54",
+      "durationSec": 174,
+      "file_id": "BAACAgIAAxkDAAN6axKzCdc3gzLrWbbtDS5S5963WrsAAvqvAAKw0JlIeD4NIaFqDBo9BA"
+    },
+    {
+      "code": "G12",
+      "level": "A1",
+      "title": "Present Continuous",
+      "duration": "3:32",
+      "durationSec": 212,
+      "file_id": "BAACAgIAAxkDAAN7axKzJ_eNb-QeahcfpPPHFoWYu3QAAv2vAAKw0JlIRfS8UKzsPI09BA"
+    },
+    {
+      "code": "G13",
+      "level": "A1",
+      "title": "Countable va uncountable, some / any / much / many",
+      "duration": "2:45",
+      "durationSec": 165,
+      "file_id": "BAACAgIAAxkDAAN8axKzQNerigNvLzzxYJsqmiV3tpkAAgOwAAKw0JlIkoBAqOpjFgI9BA"
+    },
+    {
+      "code": "G14",
+      "level": "A1",
+      "title": "Sanoq va sana",
+      "duration": "2:57",
+      "durationSec": 177,
+      "file_id": "BAACAgIAAxkDAAN9axKzSRdPVYFH_a6p_aPeMAo-MTkAAgSwAAKw0JlILzLriYiV29U9BA"
+    },
+    {
+      "code": "G15",
+      "level": "A1",
+      "title": "Past Simple",
+      "duration": "2:55",
+      "durationSec": 175,
+      "file_id": "BAACAgIAAxkDAAN-axKzUkRzZ-GwFXQd65rkZazD-6YAAgWwAAKw0JlIOKx9Zis8l789BA"
+    },
+    {
+      "code": "G16",
+      "level": "A1",
+      "title": "Gap tartibi (Word order)",
+      "duration": "2:29",
+      "durationSec": 149,
+      "file_id": "BAACAgIAAxkDAAN_axKzW89ZK-vSz32au-5NYLW-vDoAAgawAAKw0JlISLWcEdzMKG89BA"
+    },
+    {
+      "code": "G17",
+      "level": "A1",
+      "title": "Adverbs of frequency",
+      "duration": "2:25",
+      "durationSec": 145,
+      "file_id": "BAACAgIAAxkDAAOAaxKzZq6MUzId_DdPWOTUPJoBH9YAAgewAAKw0JlIItXEdKGotEI9BA"
+    },
+    {
+      "code": "G18",
+      "level": "A1",
+      "title": "Object pronouns",
+      "duration": "2:12",
+      "durationSec": 132,
+      "file_id": "BAACAgIAAxkDAAOBaxKzdyWHIdf--dHsqy-yU-ptAAH2AAIJsAACsNCZSK2SOCHLNzkQPQQ"
+    },
+    {
+      "code": "G19",
+      "level": "A1",
+      "title": "This / that / these / those",
+      "duration": "2:22",
+      "durationSec": 142,
+      "file_id": "BAACAgIAAxkDAAOCaxKzhYgp4u06MsmQVueHxTvGg3QAAgqwAAKw0JlIc9Ru3Pz6YeI9BA"
+    },
+    {
+      "code": "G20",
+      "level": "A1",
+      "title": "Would like va like + -ing",
+      "duration": "2:24",
+      "durationSec": 144,
+      "file_id": "BAACAgIAAxkDAAODaxKzjm0dqW5BXF8MrGUJgiV-Q5MAAguwAAKw0JlIrdAv8JPqBbc9BA"
+    },
+    {
+      "code": "G21",
+      "level": "A1",
+      "title": "Was / were",
+      "duration": "2:37",
+      "durationSec": 157,
+      "file_id": "BAACAgIAAxkDAAOEaxKzoMvDkESl-EiyxJ4DIvW4cZYAAgywAAKw0JlIziEyGOuvjbw9BA"
+    },
+    {
+      "code": "G22",
+      "level": "A2",
+      "title": "Past Continuous",
+      "duration": "2:37",
+      "durationSec": 157,
+      "file_id": "BAACAgIAAxkDAAOFaxKzrxHlbEOHSMlPOy-SSRNdM8IAAg6wAAKw0JlIPXCsaKfpfY49BA"
+    },
+    {
+      "code": "G23",
+      "level": "A2",
+      "title": "Comparatives va superlatives",
+      "duration": "2:35",
+      "durationSec": 155,
+      "file_id": "BAACAgIAAxkDAAOGaxKzxY2nuHApTJDstS7E5H6lYOoAAg-wAAKw0JlIq9eHRpPqlYw9BA"
+    },
+    {
+      "code": "G24",
+      "level": "A2",
+      "title": "Adverbs va sifatlar tartibi",
+      "duration": "2:31",
+      "durationSec": 151,
+      "file_id": "BAACAgIAAxkDAAOHaxKz1aNP_s0geVZOiOLvf5KCaAcAAhCwAAKw0JlIxr3u6_Bme2U9BA"
+    },
+    {
+      "code": "G25",
+      "level": "A2",
+      "title": "Joy va harakat predloglari",
+      "duration": "2:24",
+      "durationSec": 144,
+      "file_id": "BAACAgIAAxkDAAOIaxKz64A-z7gTdfV5cfoqBkkycywAAhOwAAKw0JlIa7U8GAOIYs09BA"
+    },
+    {
+      "code": "G26",
+      "level": "A2",
+      "title": "Modal fe'llar",
+      "duration": "2:20",
+      "durationSec": 140,
+      "file_id": "BAACAgIAAxkDAAOJaxK0AnS-jgABqYGyBiezmz14r2AeAAIVsAACsNCZSKRmH65DLxboPQQ"
+    },
+    {
+      "code": "G27",
+      "level": "A2",
+      "title": "Present Perfect",
+      "duration": "2:53",
+      "durationSec": 173,
+      "file_id": "BAACAgIAAxkDAAOKaxK0FGeAPr-Q-E7PD-YekO5uXYgAAhawAAKw0JlID1en3NIT63I9BA"
+    },
+    {
+      "code": "G28",
+      "level": "A2",
+      "title": "Past Simple va Present Perfect",
+      "duration": "2:31",
+      "durationSec": 151,
+      "file_id": "BAACAgIAAxkDAAOLaxK0ISvT4ZWsiWXsD_mj-pcL2z0AAhewAAKw0JlIf1eLpAABNbo-PQQ"
+    },
+    {
+      "code": "G29",
+      "level": "A2",
+      "title": "Future: will va going to",
+      "duration": "2:31",
+      "durationSec": 151,
+      "file_id": "BAACAgIAAxkDAAOMaxK0LcmS4eX2kmgJLL_vVTdiZ3AAAhiwAAKw0JlIRjwncz0ZIIQ9BA"
+    },
+    {
+      "code": "G30",
+      "level": "A2",
+      "title": "Used to va would",
+      "duration": "2:15",
+      "durationSec": 135,
+      "file_id": "BAACAgIAAxkDAAONaxK0PDCDSgABpuRboSoGo-uTYvTlAAIasAACsNCZSA52eGH_ghAaPQQ"
+    },
+    {
+      "code": "G31",
+      "level": "A2",
+      "title": "Savollar va question tags",
+      "duration": "2:18",
+      "durationSec": 138,
+      "file_id": "BAACAgIAAxkDAAOOaxK0TK5l7U4K8EnslZi9oSW3P7cAAhuwAAKw0JlIxUdicaeWW3o9BA"
+    },
+    {
+      "code": "G32",
+      "level": "A2",
+      "title": "Phrasal verbs",
+      "duration": "2:02",
+      "durationSec": 122,
+      "file_id": "BAACAgIAAxkDAAOPaxK0VPfbdIzrLsPKhp90CO658dIAAhywAAKw0JlIpS_sY0wXe4g9BA"
+    },
+    {
+      "code": "G33",
+      "level": "A2",
+      "title": "So, such, too, enough",
+      "duration": "2:20",
+      "durationSec": 140,
+      "file_id": "BAACAgIAAxkDAAOQaxK0X01S8a8rRan1zGuc0kXqz08AAh2wAAKw0JlIB4MXp91MC6Q9BA"
+    },
+    {
+      "code": "G34",
+      "level": "A2",
+      "title": "Sifatlar: -ed va -ing",
+      "duration": "2:17",
+      "durationSec": 137,
+      "file_id": "BAACAgIAAxkDAAORaxK0b-6jItVc236twNPy4QABJYAXAAIesAACsNCZSPDuk68_MQIvPQQ"
+    },
+    {
+      "code": "G35",
+      "level": "A2",
+      "title": "Tarjima mashqlari",
+      "duration": "2:04",
+      "durationSec": 124,
+      "file_id": "BAACAgIAAxkDAAOSaxK0epqFGRrY-K6UfHfBc70YHq8AAh-wAAKw0JlIN75KWSJmidU9BA"
+    },
+    {
+      "code": "G36",
+      "level": "A2",
+      "title": "Quantifiers",
+      "duration": "2:22",
+      "durationSec": 142,
+      "file_id": "BAACAgIAAxkDAAOTaxK0g_FzYf9p4lWX5DMp8DY5aeUAAiCwAAKw0JlINfBObb_9Ti09BA"
+    },
+    {
+      "code": "G37",
+      "level": "A2",
+      "title": "Must / have to / should",
+      "duration": "2:12",
+      "durationSec": 132,
+      "file_id": "BAACAgIAAxkDAAOUaxK0izvt0BNboYRgcSpzxCpwbwcAAiGwAAKw0JlI0Ko3_xoV4bQ9BA"
+    },
+    {
+      "code": "G38",
+      "level": "A2",
+      "title": "Present Continuous kelajak uchun",
+      "duration": "2:22",
+      "durationSec": 142,
+      "file_id": "BAACAgIAAxkDAAOVaxK0k80BUJfIf5g5EPYtaa6XmyEAAiKwAAKw0JlIzyXYR34g5Rc9BA"
+    },
+    {
+      "code": "G39",
+      "level": "A2",
+      "title": "Reflexive pronouns va each other",
+      "duration": "2:24",
+      "durationSec": 144,
+      "file_id": "BAACAgIAAxkDAAOWaxK0m83yYYnmEzwws0pvg-eQm1gAAiOwAAKw0JlIkOljkirE-7Y9BA"
+    },
+    {
+      "code": "G40",
+      "level": "A2",
+      "title": "How + sifat so'roqlari",
+      "duration": "2:20",
+      "durationSec": 140,
+      "file_id": "BAACAgIAAxkDAAOXaxK0okVBawdxWCP4SYz_HgdL9zYAAiSwAAKw0JlIXrsxutSU0xs9BA"
+    },
+    {
+      "code": "G41",
+      "level": "A2",
+      "title": "Past Simple: noto'g'ri fe'llar",
+      "duration": "2:14",
+      "durationSec": 134,
+      "file_id": "BAACAgIAAxkDAAOYaxK0qyimNyN0jXBjwrzExqniIQgAAiWwAAKw0JlIf53WdmVPJXI9BA"
+    },
+    {
+      "code": "G42",
+      "level": "B1",
+      "title": "Conditionals · Zero · First",
+      "duration": "2:21",
+      "durationSec": 141,
+      "file_id": "BAACAgIAAxkDAAIBQWsWGj_vEIAYCGgtulD0lG73CqVQAAIMqQACHzq4SPNe-hQxJA60PQQ"
+    },
+    {
+      "code": "G43",
+      "level": "B1",
+      "title": "Passive Voice",
+      "duration": "2:14",
+      "durationSec": 134,
+      "file_id": "BAACAgIAAxkDAAIBQmsWGkzHP4EINfbuXJ4i3xelhpHRAAINqQACHzq4SNsk6CT3DiFhPQQ"
+    },
+    {
+      "code": "G44",
+      "level": "B1",
+      "title": "Reported Speech",
+      "duration": "2:15",
+      "durationSec": 135,
+      "file_id": "BAACAgIAAxkDAAIBQGsWGjsGor0nSCAcLmGzj6PmbuMiAAILqQACHzq4SH5hjvnzp9L1PQQ"
+    },
+    {
+      "code": "G45",
+      "level": "B1",
+      "title": "Relative Clauses",
+      "duration": "2:22",
+      "durationSec": 142,
+      "file_id": "BAACAgIAAxkDAAIBRGsWGk2YicP44MoQbqiAj4yPBxaOAAIPqQACHzq4SAtDle90sCAEPQQ"
+    },
+    {
+      "code": "G46",
+      "level": "B1",
+      "title": "Gerund · Infinitive",
+      "duration": "2:10",
+      "durationSec": 130,
+      "file_id": "BAACAgIAAxkDAAIBQ2sWGkxRDdJIqzLbgS382kFktufBAAIOqQACHzq4SONSasdxUpYSPQQ"
+    },
+    {
+      "code": "G47",
+      "level": "B1",
+      "title": "Past Perfect",
+      "duration": "2:14",
+      "durationSec": 134,
+      "file_id": "BAACAgIAAxkDAAIBRWsWGlQokdKtu0Z8oxqEnHAhQjTJAAIQqQACHzq4SEmxrenALezSPQQ"
+    },
+    {
+      "code": "G48",
+      "level": "B1",
+      "title": "Present Perfect Continuous",
+      "duration": "2:16",
+      "durationSec": 136,
+      "file_id": "BAACAgIAAxkDAAIBRmsWGlu3bcVp0p6Sjl9fcv0zN0VgAAIRqQACHzq4SIpEayV29bXxPQQ"
+    },
+    {
+      "code": "G49",
+      "level": "B1",
+      "title": "Future Continuous",
+      "duration": "2:18",
+      "durationSec": 138,
+      "file_id": "BAACAgIAAxkDAAIBSGsWGl03d_DAfnnvtMu5HhWm7rqvAAITqQACHzq4SMsCprmVze1DPQQ"
+    },
+    {
+      "code": "G50",
+      "level": "B1",
+      "title": "Stative · Dynamic",
+      "duration": "1:59",
+      "durationSec": 119,
+      "file_id": "BAACAgIAAxkDAAIBR2sWGlw_9gvO-yiZSNICuDrt3uHKAAISqQACHzq4SEMWqu6D6gXvPQQ"
+    },
+    {
+      "code": "G51",
+      "level": "B1",
+      "title": "Linking Words",
+      "duration": "2:11",
+      "durationSec": 131,
+      "file_id": "BAACAgIAAxkDAAIBSWsWGmKFMiTqX8Fzux9vgBNX3tJNAAIUqQACHzq4SHHbkC48bxi0PQQ"
+    },
+    {
+      "code": "G52",
+      "level": "B1",
+      "title": "Verb Adj · Prepositions",
+      "duration": "1:59",
+      "durationSec": 119,
+      "file_id": "BAACAgIAAxkDAAIBSmsWGmmm_Ff92-Y8fcPOR4XqbwfIAAIVqQACHzq4SOPrPYZaKuIIPQQ"
+    },
+    {
+      "code": "G53",
+      "level": "B1",
+      "title": "Make · Do · Have · Take",
+      "duration": "2:05",
+      "durationSec": 125,
+      "file_id": "BAACAgIAAxkDAAIBS2sWGmm7ii7NEwsRD5r0ypzWdzcqAAIWqQACHzq4SGupuV9J-ufRPQQ"
+    },
+    {
+      "code": "G54",
+      "level": "B1",
+      "title": "Chalkash fe'llar",
+      "duration": "1:56",
+      "durationSec": 116,
+      "file_id": "BAACAgIAAxkDAAIBTGsWGmoBSmPA91N4wIbENA68vT_kAAIXqQACHzq4SNIobCh-lc4FPQQ"
+    },
+    {
+      "code": "G55",
+      "level": "B1",
+      "title": "Ega va fe'l moslashuvi",
+      "duration": "2:02",
+      "durationSec": 122,
+      "file_id": "BAACAgIAAxkDAAIBTWsWGnTUmVCFaPn6i--aiRCTJkleAAIYqQACHzq4SPBB8UiyftSYPQQ"
+    },
+    {
+      "code": "G56",
+      "level": "B1",
+      "title": "Zamonni tanlash",
+      "duration": "2:02",
+      "durationSec": 122,
+      "file_id": "BAACAgIAAxkDAAIBT2sWGn2HhwRF7zczwOmIa52094H_AAIaqQACHzq4SNBD0Nuc_Gw5PQQ"
+    },
+    {
+      "code": "G57",
+      "level": "B1",
+      "title": "Taxmin fe'llari",
+      "duration": "1:56",
+      "durationSec": 116,
+      "file_id": "BAACAgIAAxkDAAIBTmsWGnwdRvLapbCdLhKvcDVKoIKUAAIZqQACHzq4SP7slfTaRWKgPQQ"
+    },
+    {
+      "code": "G58",
+      "level": "B1",
+      "title": "Ko'nikish iboralari",
+      "duration": "2:01",
+      "durationSec": 121,
+      "file_id": "BAACAgIAAxkDAAIBUGsWGn9meBSFSJoHYp1_dhxgTwhhAAIbqQACHzq4SMbILwhOVhNbPQQ"
+    },
+    {
+      "code": "G59",
+      "level": "B1",
+      "title": "Bilvosita savollar",
+      "duration": "2:00",
+      "durationSec": 120,
+      "file_id": "BAACAgIAAxkDAAIBUWsWGonA_G_4PMW6VZgxJjhjr49RAAIcqQACHzq4SBcSk5j6I-7vPQQ"
+    },
+    {
+      "code": "G60",
+      "level": "B1",
+      "title": "Kelasi zamon payt gaplari",
+      "duration": "2:10",
+      "durationSec": 130,
+      "file_id": "BAACAgIAAxkDAAIBVGsWGpT0ggYEZ1ISLfQ6D_e8oB6SAAIfqQACHzq4SKcTIHa0Em02PQQ"
+    },
+    {
+      "code": "G61",
+      "level": "B1",
+      "title": "Qo'shimcha izohli nisbiy gaplar",
+      "duration": "2:17",
+      "durationSec": 137,
+      "file_id": "BAACAgIAAxkDAAIBU2sWGpN3SaLqL38I_58qFdFStDYAAx6pAAIfOrhIpN4YuVOndHg9BA"
+    },
+    {
+      "code": "G62",
+      "level": "B1",
+      "title": "Majhul nisbat 2",
+      "duration": "2:04",
+      "durationSec": 124,
+      "file_id": "BAACAgIAAxkDAAIBUmsWGpM9yGw471kn6sw5mkiUerYhAAIdqQACHzq4SJu2f4na6gAB-T0E"
+    },
+    {
+      "code": "G63",
+      "level": "B1",
+      "title": "Ko'chirma gap 2",
+      "duration": "2:09",
+      "durationSec": 129,
+      "file_id": "BAACAgIAAxkDAAIBVWsWGptDnMEAAVl-F14jStJNqKMxPQACIKkAAh86uEh3pLFoyRUdDz0E"
+    },
+    {
+      "code": "G64",
+      "level": "B2",
+      "title": "Shart gaplar: 2, 3 va aralash",
+      "duration": "2:09",
+      "durationSec": 129,
+      "file_id": "BAACAgIAAxkDAAIBVmsWGqaXhMTj0on_6TmqmqP_Z1yuAAIhqQACHzq4SNlzKjILoTL8PQQ"
+    },
+    {
+      "code": "G65",
+      "level": "B2",
+      "title": "O'tgan tugallangan davomli",
+      "duration": "2:09",
+      "durationSec": 129,
+      "file_id": "BAACAgIAAxkDAAIBV2sWGqnZOGsnh3W0-xnpD6Nei5-0AAIiqQACHzq4SNjdhqardHl1PQQ"
+    },
+    {
+      "code": "G66",
+      "level": "B2",
+      "title": "Kelasi tugallangan zamon",
+      "duration": "2:05",
+      "durationSec": 125,
+      "file_id": "BAACAgIAAxkDAAIBWGsWGqxazm2yK74bvlMNRMUZgT7CAAIjqQACHzq4SFigi506RwABGj0E"
+    },
+    {
+      "code": "G67",
+      "level": "B2",
+      "title": "Afsus va orzu iboralari",
+      "duration": "2:04",
+      "durationSec": 124,
+      "file_id": "BAACAgIAAxkDAAIBWWsWGrCkC_v3ENXovs1iTZZHmtTTAAIkqQACHzq4SAjziTGuD3mFPQQ"
+    },
+    {
+      "code": "G68",
+      "level": "B2",
+      "title": "Qildirish iborasi",
+      "duration": "2:05",
+      "durationSec": 125,
+      "file_id": "BAACAgIAAxkDAAIBWmsWGsBfJQnho6HLrMr9ErGOv5ntAAIlqQACHzq4SBUFOWGeBI8ZPQQ"
+    },
+    {
+      "code": "G69",
+      "level": "B2",
+      "title": "Aniqlovchilar",
+      "duration": "2:03",
+      "durationSec": 123,
+      "file_id": "BAACAgIAAxkDAAIBW2sWGsEHFxYpnTfGpOkvFrZNxCSmAAImqQACHzq4SGjKlNVEmZj2PQQ"
+    },
+    {
+      "code": "G70",
+      "level": "B2",
+      "title": "Afzallik va maslahat",
+      "duration": "2:01",
+      "durationSec": 121,
+      "file_id": "BAACAgIAAxkDAAIBXGsWGsLUOQ6XAAEJjegghKcYf8MCygACJ6kAAh86uEjsrcWMV6izTT0E"
+    },
+    {
+      "code": "G71",
+      "level": "B2",
+      "title": "Ko'chirma gap fe'llari",
+      "duration": "2:14",
+      "durationSec": 134,
+      "file_id": "BAACAgIAAxkDAAIBXWsWGtGkBCUNF7vIhuFQIXVTs6dFAAIoqQACHzq4SKDn1zLipiGoPQQ"
+    },
+    {
+      "code": "G72",
+      "level": "B2",
+      "title": "O'tmishdagi modal fe'llar",
+      "duration": "1:53",
+      "durationSec": 113,
+      "file_id": "BAACAgIAAxkDAAIBXmsWGtlk7kyTXN-lC2y112X5h1O2AAIpqQACHzq4SJVgUQKkxerCPQQ"
+    },
+    {
+      "code": "G73",
+      "level": "B2",
+      "title": "Murakkab zamonlar",
+      "duration": "2:16",
+      "durationSec": 136,
+      "file_id": "BAACAgIAAxkDAAIBX2sWGt1dI0JfNz9bfNT5w8wE0YHtAAIqqQACHzq4SP3x4imW7aJjPQQ"
+    },
+    {
+      "code": "G74",
+      "level": "B2",
+      "title": "Majhul ko'chirma iboralari",
+      "duration": "2:06",
+      "durationSec": 126,
+      "file_id": "BAACAgIAAxkDAAIBYGsWGuRB4c3gpsv1ZQp8rfJfq9UJAAIrqQACHzq4SEpcbM6-M6avPQQ"
+    },
+    {
+      "code": "G75",
+      "level": "B2",
+      "title": "O'tmish taxminlari",
+      "duration": "2:00",
+      "durationSec": 120,
+      "file_id": "BAACAgIAAxkDAAIBYWsWGu2dhvy62izlfjcKQGhh0JMJAAIsqQACHzq4SI_qS21Uess6PQQ"
+    },
+    {
+      "code": "G76",
+      "level": "B2",
+      "title": "Ma'nosi o'zgaradigan fe'llar",
+      "duration": "2:05",
+      "durationSec": 125,
+      "file_id": "BAACAgIAAxkDAAIBYmsWGvROK5AI__fmylt8aEUQYpw1AAItqQACHzq4SLuKrvVmkP8mPQQ"
+    },
+    {
+      "code": "G77",
+      "level": "B2",
+      "title": "Fe'l qoliplari",
+      "duration": "2:03",
+      "durationSec": 123,
+      "file_id": "BAACAgIAAxkDAAIBY2sWGvhL6favJlH017Lx9NNH6dlFAAIuqQACHzq4SOQXyKzkv2HHPQQ"
+    },
+    {
+      "code": "G78",
+      "level": "B2",
+      "title": "Shart bog'lovchilari",
+      "duration": "2:13",
+      "durationSec": 133,
+      "file_id": "BAACAgIAAxkDAAIBZGsWGv8ciyC6lUY_3rIqtyEkEUhSAAIvqQACHzq4SMcWKT9KC1hnPQQ"
+    },
+    {
+      "code": "G79",
+      "level": "B2",
+      "title": "Murakkab qiyoslashlar",
+      "duration": "2:08",
+      "durationSec": 128,
+      "file_id": "BAACAgIAAxkDAAIBZWsWGwkRTuKlGpNfdiDE25FMrY4qAAIwqQACHzq4SBLtpsTCA2-BPQQ"
+    },
+    {
+      "code": "G80",
+      "level": "B2",
+      "title": "Artikllar (murakkab)",
+      "duration": "2:05",
+      "durationSec": 125,
+      "file_id": "BAACAgIAAxkDAAIBZmsWGwoUMcYtlueItjVNDoGG_5_uAAIxqQACHzq4SNFnFEAVwV4cPQQ"
+    },
+    {
+      "code": "G81",
+      "level": "B2",
+      "title": "Miqdor so'zlari (murakkab)",
+      "duration": "2:01",
+      "durationSec": 121,
+      "file_id": "BAACAgIAAxkDAAIBZ2sWGw_8SE6pHArpUZYjrr_xdlX-AAIyqQACHzq4SDUBpF1mNrUQPQQ"
+    },
+    {
+      "code": "G82",
+      "level": "B2",
+      "title": "O'tmishdagi kelajak",
+      "duration": "2:04",
+      "durationSec": 124,
+      "file_id": "BAACAgIAAxkDAAIBaGsWGxMvRDLOocnETh0s449OiWnSAAIzqQACHzq4SPbwroCiPIxOPQQ"
+    },
+    {
+      "code": "G83",
+      "level": "B2",
+      "title": "Qarama-qarshilik",
+      "duration": "2:08",
+      "durationSec": 128,
+      "file_id": "BAACAgIAAxkDAAIBaWsWGx8pYkwB0F-7io8jPY8zyQeBAAI0qQACHzq4SMAsBwABlBjuBj0E"
+    },
+    {
+      "code": "G84",
+      "level": "B2",
+      "title": "Ta'kidli gaplar",
+      "duration": "2:05",
+      "durationSec": 125,
+      "file_id": "BAACAgIAAxkDAAIBamsWGx-EnJeK2Bhk-4Hj-cwnMBgMAAI1qQACHzq4SGIZOXJPB-MDPQQ"
+    },
+    {
+      "code": "G85",
+      "level": "B2",
+      "title": "Qisqartirish",
+      "duration": "2:00",
+      "durationSec": 120,
+      "file_id": "BAACAgIAAxkDAAIBa2sWGyUxhu3niRSDlepyGwoK8xfMAAI2qQACHzq4SMJNG3ijRWWnPQQ"
+    },
+    {
+      "code": "G86",
+      "level": "B2",
+      "title": "So'z yasalishi",
+      "duration": "2:01",
+      "durationSec": 121,
+      "file_id": "BAACAgIAAxkDAAIBbGsWGyalS4778cP1vSVt9m-AuNIoAAI3qQACHzq4SNLwRLOUsOVXPQQ"
+    },
+    {
+      "code": "G87",
+      "level": "B2",
+      "title": "Faraziy ma'no",
+      "duration": "2:07",
+      "durationSec": 127,
+      "file_id": "BAACAgIAAxkDAAIBbmsWGy6ti8lgR7TnQDNwwIa3QcLIAAI5qQACHzq4SOlKcTcpi3LCPQQ"
+    },
+    {
+      "code": "G88",
+      "level": "B2",
+      "title": "Istak",
+      "duration": "2:02",
+      "durationSec": 122,
+      "file_id": "BAACAgIAAxkDAAIBbWsWGy1E4aw97O4DVfbQzIwGhMNbAAI4qQACHzq4SPyw5lkpZVqePQQ"
+    }
+  ]
+}
