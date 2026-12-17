@@ -7,7 +7,7 @@
   "totalSpeaking": 42,
   "totalWriting": 12,
   "totalReading": 26,
-  "totalOther": 63,
+  "totalOther": 57,
   "days": [
     {
       "day": 1,
@@ -86,7 +86,7 @@
       "other": [
         {
           "title": "Lug‘at mashqi",
-          "html": "Lug'at mashqi: 1. out of order · 2. fancy · 3. valid · 4. accompanied by"
+          "html": "<b>Lug'at mashqi:</b>\n<code>1. out of order · 2. fancy · 3. valid · 4. accompanied by</code>"
         }
       ]
     },
@@ -162,7 +162,7 @@
       "other": [
         {
           "title": "Lug‘at mashqi",
-          "html": "Lug'at mashqi: 1. concentration · 2. unpredictably · 3. surprisingly · 4. constantly"
+          "html": "<b>Lug'at mashqi:</b>\n<code>1. concentration · 2. unpredictably · 3. surprisingly · 4. constantly</code>\n\n<b>Javoblar:</b>\n<code>1 pages · 2 Notifications · 3 time · 4 addictive · 5 room · 6 concentration</code>"
         }
       ]
     },
@@ -197,7 +197,7 @@
       "other": [
         {
           "title": "Lug‘at mashqi",
-          "html": "Lug'at mashqi: 1. It depends on · 2. to be honest · 3. what I enjoy most is · 4. I'm keen on"
+          "html": "<b>Lug'at mashqi:</b>\n<code>1. It depends on · 2. to be honest · 3. what I enjoy most is · 4. I'm keen on</code>"
         }
       ]
     },
@@ -262,7 +262,7 @@
       "other": [
         {
           "title": "Lug‘at mashqi",
-          "html": "Lug'at mashqi: 1. Great to hear from you · 2. Let me know · 3. By the way · 4. Take care"
+          "html": "<b>Lug'at mashqi:</b>\n<code>1. Great to hear from you · 2. Let me know · 3. By the way · 4. Take care</code>"
         }
       ]
     },
@@ -325,7 +325,7 @@
         },
         {
           "title": "Lug‘at mashqi",
-          "html": "Lug'at mashqi: 1. since · 2. for · 3. already · 4. yet"
+          "html": "<b>Lug'at mashqi:</b>\n<code>1. since · 2. for · 3. already · 4. yet</code>\n\n<b>Javoblar:</b>\n<code>1 B · 2 B · 3 B · 4 B · 5 B · 6 B · 7 B · 8 B · 9 A · 10 B · 11 B · 12 B</code>\n\n<b>Qo'shimcha:</b>\n<code>1. has lived · 2. saw · 3. haven't finished · 4. went · 5. has dropped · 6. met · 7. is going to rain · 8. will call</code>"
         }
       ]
     },
@@ -415,7 +415,7 @@
         },
         {
           "title": "Haftalik Mini-Test",
-          "html": "Mini-test: 1 B · 2 B · 3 A · 4 A · 5 A · 6 B · 7 B · 8 A · 9 B · 10 B"
+          "html": "<b>Mini-test:</b>\n<code>1 B · 2 B · 3 A · 4 A · 5 A · 6 B · 7 B · 8 A · 9 B · 10 B</code>"
         }
       ]
     },
@@ -491,7 +491,7 @@
         },
         {
           "title": "Lug‘at mashqi",
-          "html": "Lug'at mashqi: 1. inaccessible · 2. restoration · 3. comfortable · 4. temporarily"
+          "html": "<b>Lug'at mashqi:</b>\n<code>1. inaccessible · 2. restoration · 3. comfortable · 4. temporarily</code>\n\n<b>Javoblar:</b>\n<code>7 A · 8 B · 9 C · 10 D · 11 E · 12 F · 13 G · 14 H</code>"
         }
       ]
     },
@@ -518,12 +518,7 @@
       ],
       "writing": [],
       "reading": [],
-      "other": [
-        {
-          "title": "Lug‘at mashqi",
-          "html": "Lug'at mashqi:"
-        }
-      ]
+      "other": []
     },
     {
       "day": 9,
@@ -587,10 +582,6 @@
         {
           "title": "Mashq 1",
           "html": "<b>1) In the first photo I can see a busy outdoor market where people buy fruit and vegetables from stalls. In the second photo there is a young person shopping online on a laptop at home. The photos are different, but both show ordinary situations from everyday life.</b>\n\n\n<b>2) I think one advantage of the first option is that you can see and choose fresh food yourself, talk to the sellers and sometimes bargain. On the other hand, it is fast and convenient: you can compare prices, read reviews and shop at any time without leaving home.</b>\n\n\n<b>3) I prefer shopping online for most things because it saves time, but I like going to a market for fruit and vegetables, because they are fresher and cheaper.</b>\n"
-        },
-        {
-          "title": "Lug‘at mashqi",
-          "html": "Lug'at mashqi:"
         }
       ]
     },
@@ -657,7 +648,7 @@
         },
         {
           "title": "Lug‘at mashqi",
-          "html": "Lug'at mashqi: 1. reluctant · 2. convenient · 3. available · 4. refund"
+          "html": "<b>Lug'at mashqi:</b>\n<code>1. reluctant · 2. convenient · 3. available · 4. refund</code>\n\n<b>Javoblar:</b>\n<code>1 C · 2 B · 3 B · 4 B · 5 B · 6 B · 7 B · 8 C · 9 A · 10 B · 11 refund · 12 improve · 13 achieve · 14 colleague · 15 complain · 16 convenient · 17 available · 18 compare · 19 schedule · 20 deadline</code>"
         }
       ]
     },
@@ -900,7 +891,7 @@
       "other": [
         {
           "title": "Lug‘at mashqi",
-          "html": "Lug'at mashqi: 1. overconfidence · 2. mathematically · 3. confirmation · 4. availability"
+          "html": "<b>Lug'at mashqi:</b>\n<code>1. overconfidence · 2. mathematically · 3. confirmation · 4. availability</code>\n\n<b>Javoblar:</b>\n<code>15 A · 16 B · 17 C · 18 D · 19 E · 20 F</code>"
         }
       ]
     },
@@ -986,10 +977,6 @@
         {
           "title": "Mashq 1",
           "html": "<b>1) In the first photo I can see boys playing football on a grass pitch outdoors. In the second photo there is a teenager playing a video game indoors on a big screen. The photos are different, but both show ordinary situations from everyday life.</b>\n\n\n<b>2) I think one advantage of the first option is that it keeps you fit, you breathe fresh air and you learn teamwork. On the other hand, computer games are fun, you can play with friends online and they can develop quick thinking.</b>\n\n\n<b>3) I prefer outdoor sports, because they are good for my health. I only play computer games for a short time at weekends.</b>\n"
-        },
-        {
-          "title": "Lug‘at mashqi",
-          "html": "Lug'at mashqi:"
         }
       ]
     },
@@ -1056,7 +1043,7 @@
         },
         {
           "title": "8 · XATOLAR DAFTARI",
-          "html": "1 A · 2 B · 3 B · 4 B · 5 B · 6 A · 7 A · 8 B · 9 C · 10 B · 11 B · 12 A"
+          "html": "<b>Javoblar:</b>\n<code>1 A · 2 B · 3 B · 4 B · 5 B · 6 A · 7 A · 8 B · 9 C · 10 B · 11 B · 12 A</code>"
         }
       ]
     },
@@ -1299,7 +1286,7 @@
       "other": [
         {
           "title": "Lug‘at mashqi",
-          "html": "Lug'at mashqi: 1. international · 2. uninhabitable · 3. conversation · 4. unavoidable"
+          "html": "<b>Lug'at mashqi:</b>\n<code>1. international · 2. uninhabitable · 3. conversation · 4. unavoidable</code>\n\n<b>Javoblar:</b>\n<code>21 B · 22 B · 23 A · 24 A · 25 T · 26 F · 27 T · 28 F · 29 NG</code>"
         }
       ]
     },
@@ -1385,10 +1372,6 @@
         {
           "title": "Mashq 1",
           "html": "<b>1) In the first photo I can see a person reading a paper book on a sofa. In the second photo there is a person reading an e-book on a tablet on a train. The photos are different, but both show ordinary situations from everyday life.</b>\n\n\n<b>2) I think one advantage of the first option is that a paper book does not need a battery, it is easier on the eyes and many people enjoy its smell and feel. On the other hand, an e-book is light, you can carry hundreds of books in one device and you can change the font size.</b>\n\n\n<b>3) I prefer paper books because I concentrate better and my eyes do not get tired, but on a trip I take my tablet.</b>\n"
-        },
-        {
-          "title": "Lug‘at mashqi",
-          "html": "Lug'at mashqi:"
         }
       ]
     },
@@ -1455,7 +1438,7 @@
         },
         {
           "title": "Lug‘at mashqi",
-          "html": "Lug'at mashqi: 1. curriculum · 2. literacy · 3. tuition · 4. obesity"
+          "html": "<b>Lug'at mashqi:</b>\n<code>1. curriculum · 2. literacy · 3. tuition · 4. obesity</code>\n\n<b>Javoblar:</b>\n<code>1 C · 2 A · 3 A · 4 A · 5 C · 6 C · 7 A · 8 A · 9 B · 10 A · 11 poverty · 12 pollution · 13 urban · 14 equal · 15 community · 16 literacy · 17 habit · 18 obesity · 19 unemployment · 20 lifestyle</code>"
         }
       ]
     },
@@ -1694,7 +1677,7 @@
       "other": [
         {
           "title": "Lug‘at mashqi",
-          "html": "Lug'at mashqi: 1. international · 2. increasingly · 3. traditional · 4. tajikistan"
+          "html": "<b>Lug'at mashqi:</b>\n<code>1. international · 2. increasingly · 3. traditional · 4. tajikistan</code>\n\n<b>Javoblar:</b>\n<code>30 endangered · 31 Sogdian · 32 home · 33 cities · 34 B · 35 A</code>"
         }
       ]
     },
@@ -1836,10 +1819,6 @@
         {
           "title": "Mashq 1",
           "html": "<b>1) In the first photo I can see people exercising on machines in a gym. In the second photo there is a woman jogging in a park in the morning. The photos are different, but both show ordinary situations from everyday life.</b>\n\n\n<b>2) I think one advantage of the first option is that a gym has many machines, a trainer and you can exercise in any weather. On the other hand, jogging in a park is free, you enjoy fresh air and it is good for your mood.</b>\n\n\n<b>3) I prefer jogging in a park, because it is free and relaxing. In winter I would use the gym.</b>\n"
-        },
-        {
-          "title": "Lug‘at mashqi",
-          "html": "Lug'at mashqi:"
         }
       ]
     },
@@ -1931,7 +1910,7 @@
         },
         {
           "title": "8 · XATOLAR DAFTARI",
-          "html": "1 B · 2 B · 3 A · 4 B · 5 B · 6 B · 7 A · 8 A · 9 B · 10 B · 11 A · 12 B"
+          "html": "<b>Javoblar:</b>\n<code>1 B · 2 B · 3 A · 4 B · 5 B · 6 B · 7 A · 8 A · 9 B · 10 B · 11 A · 12 B</code>"
         }
       ]
     },
@@ -2104,12 +2083,7 @@
       ],
       "writing": [],
       "reading": [],
-      "other": [
-        {
-          "title": "Lug‘at mashqi",
-          "html": "Lug'at mashqi:"
-        }
-      ]
+      "other": []
     },
     {
       "day": 33,
@@ -2170,7 +2144,7 @@
         },
         {
           "title": "Lug‘at mashqi",
-          "html": "Lug'at mashqi: 1. arguably · 2. undermine · 3. inevitable · 4. mitigate"
+          "html": "<b>Lug'at mashqi:</b>\n<code>1. arguably · 2. undermine · 3. inevitable · 4. mitigate</code>\n\n<b>Javoblar:</b>\n<code>1 B · 2 A · 3 B · 4 C · 5 B · 6 A · 7 B · 8 A · 9 B · 10 A · 11 consequences · 12 emerge · 13 undermine · 14 perceive · 15 implement · 16 inevitable · 17 assume · 18 substantial · 19 phenomenon · 20 widespread</code>"
         }
       ]
     },
@@ -2237,7 +2211,7 @@
         },
         {
           "title": "8 · XATOLAR DAFTARI",
-          "html": "1 A · 2 B · 3 B · 4 B · 5 B · 6 B · 7 A · 8 A · 9 A · 10 B · 11 B · 12 A"
+          "html": "<b>Javoblar:</b>\n<code>1 A · 2 B · 3 B · 4 B · 5 B · 6 B · 7 A · 8 A · 9 A · 10 B · 11 B · 12 A</code>"
         }
       ]
     },
