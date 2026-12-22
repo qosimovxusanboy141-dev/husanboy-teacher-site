@@ -221,9 +221,9 @@
       --border: #e4e4e7;
       --border-strong: #d4d4d8;
 
-      --brand: #1d4ed8;
-      --brand-soft: rgba(29, 78, 216, 0.08);
-      --brand-border: rgba(29, 78, 216, 0.24);
+      --brand: #15803d;
+      --brand-soft: rgba(21, 128, 61, 0.09);
+      --brand-border: rgba(21, 128, 61, 0.28);
 
       --ok: #15803d;
       --ok-soft: #f0fdf4;
@@ -1441,6 +1441,95 @@
         padding: 0 7px;
       }
     }
+    /* Marketing Hero CRM Card, Live Books Store & Order Modal */
+    .hero-crm-card {
+      background: var(--surface);
+      border: 1.5px solid var(--brand-border);
+      border-radius: var(--r-lg);
+      padding: 20px;
+      box-shadow: 0 12px 32px rgba(21, 128, 61, 0.08);
+      margin-bottom: 14px;
+    }
+    .hero-crm-title { font-size: 18px; font-weight: 700; letter-spacing: -0.02em; color: var(--ink); margin: 8px 0 4px; }
+    .hero-crm-sub { font-size: 13px; color: var(--muted); margin: 0 0 14px; line-height: 1.45; }
+    .crm-row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    @media (max-width: 480px) { .crm-row-2 { grid-template-columns: 1fr; } }
+    .btn-emerald {
+      background: linear-gradient(135deg, #16a34a, #15803d);
+      color: #fff !important;
+      border-color: transparent !important;
+      box-shadow: 0 4px 14px rgba(21, 128, 61, 0.28);
+    }
+    .btn-emerald:hover { filter: brightness(1.06); }
+    .crm-ok-msg {
+      display: none;
+      margin-top: 10px;
+      padding: 10px 12px;
+      border-radius: var(--r-sm);
+      background: var(--ok-soft);
+      border: 1px solid var(--ok-border);
+      color: var(--ok);
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .crm-ok-msg.show { display: block; }
+
+    .lab-cta-strip {
+      margin-top: 22px;
+      padding: 18px 20px;
+      border-radius: var(--r-lg);
+      background: linear-gradient(135deg, rgba(21,128,61,0.10), rgba(16,185,129,0.05));
+      border: 1px solid var(--brand-border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .books-store-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
+      gap: 14px;
+    }
+    .book-sale-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--r-lg);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      box-shadow: var(--card-shadow);
+      transition: transform .15s, border-color .15s;
+    }
+    .book-sale-card:hover { transform: translateY(-2px); border-color: var(--brand-border); }
+    .book-sale-price { font-size: 20px; font-weight: 800; color: var(--brand); letter-spacing: -0.02em; }
+    .book-sale-old { font-size: 13px; color: var(--faint); text-decoration: line-through; margin-left: 6px; }
+    .book-sale-inc { font-size: 12px; color: var(--muted); padding: 6px 9px; border-radius: 7px; background: var(--subtle-bg); }
+
+    .order-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(9, 9, 11, 0.56);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 120;
+    }
+    .order-backdrop.open { display: flex; }
+    .order-box {
+      width: 100%;
+      max-width: 440px;
+      max-height: 92dvh;
+      overflow-y: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.28);
+    }
   </style>
 </head>
 <body>
@@ -1454,10 +1543,10 @@
       </a>
 
       <div class="nav-links">
+        <a class="nav-link" href="#lab">Reading &amp; Writing (14)</a>
         <a class="nav-link" href="#programs">Kutubxona (23)</a>
-        <a class="nav-link" href="#lab">Amaliy mashqlar (14)</a>
+        <a class="nav-link" href="#books-store">Kitoblar do‘koni</a>
         <a class="nav-link" href="#author">Muallif va ilova</a>
-        <a class="nav-link" href="#results">Natijalar</a>
         <a class="nav-link" href="#enroll">Sinov darsi</a>
       </div>
 
@@ -1503,17 +1592,25 @@
         <span><span class="idx">03</span>450 kunlik imtihon tizimi</span>
         <svg class="ico" viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
       </a>
+      <a class="drawer-link" href="#books-store" onclick="toggleDrawer(false)">
+        <span><span class="idx">04</span>Kitoblar do‘koni (Buyurtma)</span>
+        <svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+      </a>
       <a class="drawer-link" href="#author" onclick="toggleDrawer(false)">
-        <span><span class="idx">04</span>Muallif va mobil ilova</span>
+        <span><span class="idx">05</span>Muallif va mobil ilova</span>
         <svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
       </a>
       <a class="drawer-link" href="./cabinet/index.html">
-        <span><span class="idx">05</span>Shaxsiy kabinet (Login / QR)</span>
+        <span><span class="idx">06</span>Shaxsiy kabinet (Login / QR)</span>
         <svg class="ico" viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
       </a>
       <a class="drawer-link" href="#enroll" onclick="toggleDrawer(false)">
-        <span><span class="idx">06</span>Bepul 1-sinov darsi</span>
+        <span><span class="idx">07</span>Bepul 1-sinov darsi</span>
         <svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+      </a>
+      <a class="drawer-link" href="./crm/index.html">
+        <span><span class="idx">08</span>Xodimlar CRM paneli (CEO/Admin)</span>
+        <svg class="ico" viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
       </a>
     </div>
     <div class="drawer-foot">
@@ -1529,25 +1626,28 @@
         <div>
           <span class="badge">
             <span class="badge-dot"></span>
-            <span>Ochiq CEFR, Multilevel va IELTS platformasi</span>
+            <span>360 kunlik ingliz tili kursi + Bepul IELTS &amp; Multilevel akademiyasi</span>
           </span>
 
           <h1 class="hero-h1">
-            Noldan C1 va <em>IELTS 8.0+</em> darajagacha tizimli akademik dastur.
+            Noldan <em>B2–C1 va IELTS 8.0+</em> gacha tizimli kurs va bepul mashqlar.
           </h1>
 
           <p class="hero-lead">
-            Qosimov Husanboy muallifligidagi 23 ta to‘liq darslik, 14 ta interaktiv amaliy mashq hamda A1 dan C1 gacha 450 kunlik lug‘at va imtihon tizimi. Ro‘yxatdan o‘tmasdan bepul foydalaning.
+            Qosimov Husanboy muallifligidagi 360 kunlik jonli kurs (A1–B2 va Kids), 23 ta bepul darslik, 14 ta Reading/Writing/Speaking laboratoriyasi va bosma kitoblar to‘plami — barchasi bitta platformada.
           </p>
 
           <div class="cta-row">
-            <a class="btn btn-primary btn-lg" href="#lab">
-              <span>Amaliy mashqlarni boshlash</span>
+            <a class="btn btn-emerald btn-lg" href="#lab">
+              <span>Bepul Reading &amp; Writing</span>
               <svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
             </a>
-            <a class="btn btn-lg" href="#programs">
-              <span>23 ta darslik katalogi</span>
+            <a class="btn btn-lg" href="#books-store">
+              <span>Kitoblar do‘koni</span>
               <svg class="ico" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m18 13-6 6-6-6"/></svg>
+            </a>
+            <a class="btn btn-lg" href="#programs">
+              <span>23 ta bepul darslik</span>
             </a>
           </div>
 
@@ -1564,6 +1664,30 @@
         </div>
 
         <div class="hero-aside">
+          <div class="hero-crm-card" id="hero-ariza">
+            <span class="badge badge-brand">Bepul 1-sinov darsi</span>
+            <h2 class="hero-crm-title">Kursga yoziling — 1-dars bepul!</h2>
+            <p class="hero-crm-sub">Ma’lumot qoldiring, mutaxassisimiz 15 daqiqa ichida bog‘lanib darajangizni bepul aniqlab beradi.</p>
+            <form id="hero-lead-form" style="display:flex;flex-direction:column;gap:10px;">
+              <input class="light-input" id="hl-name" required placeholder="Ismingiz (yoki ota-ona ismi)" />
+              <div class="crm-row-2">
+                <input class="light-input" id="hl-phone" type="tel" required placeholder="+998 90 123 45 67" />
+                <input class="light-input" id="hl-age" placeholder="Yoshingiz (masalan: 15)" />
+              </div>
+              <select class="light-input" id="hl-level">
+                <option value="360 kunlik kurs (A1–B2)">360 kunlik kurs (A1–B2)</option>
+                <option value="Kids English (bolalar)">Kids English (bolalar)</option>
+                <option value="Multilevel / CEFR (B2–C1)">Multilevel / CEFR (B2–C1)</option>
+                <option value="IELTS 7.0–8.5 Tayyorgarlik">IELTS 7.0–8.5 Tayyorgarlik</option>
+              </select>
+              <button type="submit" id="hl-btn" class="btn btn-emerald btn-lg" style="width:100%;justify-content:space-between;">
+                <span>Sinov darsiga yozilish</span>
+                <svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+              </button>
+              <div id="hl-ok" class="crm-ok-msg">Arizangiz qabul qilindi! Tez orada siz bilan bog‘lanamiz.</div>
+            </form>
+          </div>
+
           <div class="faculty-card">
             <div class="portrait-frame">
               <img src="./teacher-portrait.jpg" alt="Qosimov Husanboy Madaminjon o‘g‘li" />
@@ -1673,6 +1797,31 @@
 
         <div class="lab-stage" id="hub-stage">Yuklanmoqda...</div>
       </div>
+      <div class="lab-cta-strip">
+        <div>
+          <div style="font-size:15.5px;font-weight:700;color:var(--ink);">Bepul Reading &amp; Writing mashqlari yoqdimi?</div>
+          <div style="font-size:13px;color:var(--muted);margin-top:2px;">Ustoz nazorati ostida 360 kunlik tizimli kursga yoziling yoki mualliflik bosma kitoblarini buyurtma qiling!</div>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <a class="btn btn-emerald" href="#hero-ariza">Sinov darsiga yozilish</a>
+          <a class="btn" href="#books-store">Kitoblarni ko‘rish</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 4.5 LIVE CEO-PRICED BOOKS STOREFRONT ================= -->
+  <section class="section" id="books-store">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker">02.5 / Rasmiy Kitoblar Do‘koni</div>
+          <h2 class="sec-title">Bosma darsliklar va lug‘at daftarlari to‘plami</h2>
+        </div>
+        <p class="sec-sub">Har bir to‘plam: rangli asosiy darslik + maxsus lug‘at daftari + audio talaffuz QR-kodlari. O‘zbekiston bo‘ylab yetkazib berish mavjud.</p>
+      </div>
+
+      <div class="books-store-grid" id="books-store-grid"></div>
     </div>
   </section>
 
@@ -1776,7 +1925,7 @@
         <div class="surface-card">
           <span class="badge badge-brand">Bepul sinov darsi</span>
           <h3 style="font-size:22px;font-weight:700;letter-spacing:-0.02em;margin:10px 0 6px;color:var(--ink);">Bepul 1-sinov darsiga yoziling</h3>
-          <p style="font-size:13.5px;color:var(--muted);margin-bottom:18px;">Ma’lumotlaringizni kiriting — so‘rov ustozning qabul Telegram sahifasiga (@sakinatim_bol) tayyor matn bilan yuboriladi.</p>
+          <p style="font-size:13.5px;color:var(--muted);margin-bottom:18px;">Ma’lumotlaringizni kiriting — arizangiz to‘g‘ridan-to‘g‘ri qabul bo‘limimizga tushadi va siz bilan bog‘lanamiz.</p>
 
           <form id="enroll-form" style="display:flex;flex-direction:column;gap:12px;">
             <div class="field-group">
@@ -1790,16 +1939,17 @@
             <div class="field-group">
               <label class="field-label" for="en-course">O‘quv yo‘nalishi</label>
               <select class="light-input" id="en-course">
-                <option value="A1–C1 General English (450 kun)">A1–C1 General English (450 kun)</option>
+                <option value="360 kunlik kurs (A1–B2)">360 kunlik kurs (A1–B2)</option>
+                <option value="Kids English (Bolalar uchun)">Kids English (Bolalar uchun)</option>
                 <option value="Multilevel / CEFR (B2–C1)">Multilevel / CEFR (B2–C1)</option>
                 <option value="IELTS 7.0–8.5 Tayyorgarlik">IELTS 7.0–8.5 Tayyorgarlik</option>
-                <option value="Kids English (Bolalar uchun)">Kids English (Bolalar uchun)</option>
               </select>
             </div>
-            <button type="submit" class="btn btn-primary btn-lg" style="width:100%;justify-content:space-between;margin-top:4px;">
-              <span>Telegram orqali ariza yuborish</span>
+            <button type="submit" id="en-btn" class="btn btn-emerald btn-lg" style="width:100%;justify-content:space-between;margin-top:4px;">
+              <span>Bepul sinov darsiga ariza yuborish</span>
               <svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
             </button>
+            <div id="en-ok" class="crm-ok-msg">Arizangiz muvaffaqiyatli yuborildi! Tez orada qo‘ng‘iroq qilamiz.</div>
           </form>
         </div>
 
@@ -1858,6 +2008,7 @@
           <a href="https://t.me/xusanboy_teacher" target="_blank" rel="noopener">Kanal: @xusanboy_teacher</a>
           <a href="https://t.me/Husanboy_Teacher_Assisstant_bot" target="_blank" rel="noopener">Ilova va Ota-ona Boti</a>
           <a href="tel:+998889977746">+998 88 997 77 46</a>
+          <a href="./crm/index.html" style="color:var(--brand);font-weight:600;">Xodimlar CRM (CEO / Admin)</a>
         </div>
       </div>
 
@@ -1891,6 +2042,46 @@
       </nav>
     </div>
   </footer>
+
+  <!-- Book Order Modal -->
+  <div class="order-backdrop" id="book-order-modal" onclick="if(event.target===this) closeOrderModal()">
+    <div class="order-box" role="dialog" aria-modal="true" aria-label="Kitob buyurtmasi">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+        <span class="badge badge-brand">Kitob buyurtmasi</span>
+        <button class="btn btn-sm" type="button" onclick="closeOrderModal()">Yopish</button>
+      </div>
+      <h3 id="ord-book-title" style="margin:0 0 4px;font-size:18px;color:var(--ink);">Kitob</h3>
+      <div id="ord-book-price" style="font-size:16px;font-weight:800;color:var(--brand);margin-bottom:14px;">150 000 so‘m</div>
+      <form id="book-order-form" style="display:flex;flex-direction:column;gap:11px;">
+        <input type="hidden" id="ord-slug" />
+        <input type="hidden" id="ord-unit-price" value="150000" />
+        <div class="field-group">
+          <label class="field-label" for="ord-name">Ism va familiyangiz</label>
+          <input class="light-input" id="ord-name" required placeholder="Ali Valiyev" />
+        </div>
+        <div class="crm-row-2">
+          <div class="field-group">
+            <label class="field-label" for="ord-phone">Telefon raqam</label>
+            <input class="light-input" id="ord-phone" type="tel" required placeholder="+998 90 123 45 67" />
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="ord-qty">Soni (dona)</label>
+            <input class="light-input" id="ord-qty" type="number" min="1" max="50" value="1" oninput="updateOrderTotal()" />
+          </div>
+        </div>
+        <div class="field-group">
+          <label class="field-label" for="ord-addr">Viloyat / Shahar (yetkazib berish)</label>
+          <input class="light-input" id="ord-addr" placeholder="Masalan: Toshkent, Chilonzor" />
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:10px 12px;border-radius:9px;background:var(--subtle-bg);font-size:14px;">
+          <span style="color:var(--muted);">Jami summa:</span>
+          <b id="ord-total" style="color:var(--brand);font-size:16px;">150 000 so‘m</b>
+        </div>
+        <button type="submit" id="ord-btn" class="btn btn-emerald btn-lg" style="width:100%;justify-content:center;">Buyurtmani tasdiqlash</button>
+        <div id="ord-ok" class="crm-ok-msg">Buyurtmangiz qabul qilindi! Operatorimiz tez orada bog‘lanadi.</div>
+      </form>
+    </div>
+  </div>
 
   <!-- Ctrl+K Search Modal -->
   <div class="cmd-backdrop" id="cmd-backdrop" onclick="if(event.target===this) closeCmd()">
@@ -2127,18 +2318,131 @@
         });
       });
 
+      const CRM_API = 'https://husanboy-teacher-360-api.onrender.com';
+      const FALLBACK_BOOKS = [
+        { slug: 'a1-1', title: 'A1 Beginner — 1-qism', level: 'A1', part: '1-qism', price: 150000, badge: 'Eng ommabop', description: 'Ingliz tilini noldan boshlovchilar uchun 1–45 kunlik tizimli darslik va lug‘at daftari.', includes: 'Darslik + Lug‘at daftari + Audio QR' },
+        { slug: 'a1-2', title: 'A1 Beginner — 2-qism', level: 'A1', part: '2-qism', price: 150000, badge: '', description: 'A1 bosqichining 46–90 kunlik to‘liq grammatika, mashq va so‘zlashuv to‘plami.', includes: 'Darslik + Lug‘at daftari + Audio QR' },
+        { slug: 'a2-1', title: 'A2 Elementary — 1-qism', level: 'A2', part: '1-qism', price: 150000, badge: '', description: 'Kundalik erkin muloqot va asosiy zamonlar uchun 91–135 kunlik o‘quv qo‘llanma.', includes: 'Darslik + Lug‘at daftari + Audio QR' },
+        { slug: 'a2-2', title: 'A2 Elementary — 2-qism', level: 'A2', part: '2-qism', price: 150000, badge: '', description: 'A2 darajasini yakunlovchi 136–180 kunlik reading, writing va speaking darsligi.', includes: 'Darslik + Lug‘at daftari + Audio QR' },
+        { slug: 'b1-1', title: 'B1 Intermediate — 1-qism', level: 'B1', part: '1-qism', price: 150000, badge: 'Tavsiya etiladi', description: 'O‘rta darajada ravon gapirish va Multilevel poydevori uchun 181–225 kunlik kitob.', includes: 'Darslik + Lug‘at daftari + Audio QR' },
+        { slug: 'b1-2', title: 'B1 Intermediate — 2-qism', level: 'B1', part: '2-qism', price: 150000, badge: '', description: 'B1 darajasini mustahkamlovchi 226–270 kunlik matnlar, insholar va testlar to‘plami.', includes: 'Darslik + Lug‘at daftari + Audio QR' },
+        { slug: 'b2-1', title: 'B2 Upper-Intermediate — 1-qism', level: 'B2', part: '1-qism', price: 150000, badge: 'IELTS / CEFR', description: 'CEFR B2 va IELTS 7.0+ darajaga tayyorlovchi 271–315 kunlik akademik darslik.', includes: 'Darslik + Lug‘at daftari + Audio QR' },
+        { slug: 'b2-2', title: 'B2 Upper-Intermediate — 2-qism', level: 'B2', part: '2-qism', price: 150000, badge: 'Final bosqich', description: '360 kunlik dasturni yakunlovchi 316–360 kunlik professional imtihon to‘plami.', includes: 'Darslik + Lug‘at daftari + Audio QR' }
+      ];
+      let liveBooks = FALLBACK_BOOKS;
+      const fmtUzs = n => (Number(n) || 0).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' so‘m';
+
+      function renderBooksStore(list) {
+        const grid = document.getElementById('books-store-grid');
+        if (!grid) return;
+        grid.innerHTML = (list || []).map(b => `
+          <div class="book-sale-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+              <span class="badge">${b.level} · ${b.part || ''}</span>
+              ${b.badge ? `<span class="badge badge-brand">${b.badge}</span>` : ''}
+            </div>
+            <h3 style="margin:2px 0 0;font-size:16.5px;font-weight:700;color:var(--ink);">${b.title}</h3>
+            <div>
+              <span class="book-sale-price">${fmtUzs(b.price)}</span>
+              ${b.old_price > b.price ? `<span class="book-sale-old">${fmtUzs(b.old_price)}</span>` : ''}
+            </div>
+            <p style="margin:0;font-size:13px;color:var(--muted);line-height:1.5;flex:1;">${b.description || ''}</p>
+            <div class="book-sale-inc">${b.includes || 'Darslik + Lug‘at daftari + Audio QR'}</div>
+            <button type="button" class="btn btn-emerald" style="width:100%;justify-content:center;margin-top:4px;" onclick="openOrderModal('${b.slug}')">Buyurtma berish</button>
+          </div>
+        `).join('');
+      }
+
+      window.openOrderModal = function(slug) {
+        const b = liveBooks.find(x => x.slug === slug) || liveBooks[0];
+        if (!b) return;
+        document.getElementById('ord-slug').value = b.slug;
+        document.getElementById('ord-unit-price').value = b.price;
+        document.getElementById('ord-book-title').textContent = b.title;
+        document.getElementById('ord-book-price').textContent = fmtUzs(b.price);
+        document.getElementById('ord-qty').value = 1;
+        document.getElementById('ord-ok').classList.remove('show');
+        window.updateOrderTotal();
+        document.getElementById('book-order-modal').classList.add('open');
+      };
+      window.closeOrderModal = function() {
+        document.getElementById('book-order-modal').classList.remove('open');
+      };
+      window.updateOrderTotal = function() {
+        const p = Number(document.getElementById('ord-unit-price').value) || 0;
+        const q = Math.max(1, parseInt(document.getElementById('ord-qty').value, 10) || 1);
+        document.getElementById('ord-total').textContent = fmtUzs(p * q);
+      };
+
+      renderBooksStore(liveBooks);
+      fetch(CRM_API + '/api/crm/books')
+        .then(r => r.ok ? r.json() : null)
+        .then(d => { if (d && Array.isArray(d.books) && d.books.length) { liveBooks = d.books; renderBooksStore(liveBooks); } })
+        .catch(() => {});
+
+      async function submitCrmLead(payload, btn, okEl, form) {
+        const orig = btn.innerHTML;
+        btn.disabled = true;
+        btn.textContent = 'Yuborilmoqda...';
+        okEl.classList.remove('show');
+        try {
+          const res = await fetch(CRM_API + '/api/crm/leads', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload),
+          });
+          const data = await res.json().catch(() => ({}));
+          if (!res.ok) throw new Error(data.message || 'Xato yuz berdi');
+          okEl.textContent = data.message || 'Arizangiz qabul qilindi! Tez orada bog‘lanamiz.';
+          okEl.classList.add('show');
+          form.reset();
+        } catch (err) {
+          alert(err.message || 'Tarmoq xatosi. Qayta urinib ko‘ring.');
+        } finally {
+          btn.disabled = false;
+          btn.innerHTML = orig;
+        }
+      }
+
+      document.getElementById('hero-lead-form')?.addEventListener('submit', e => {
+        e.preventDefault();
+        submitCrmLead({
+          kind: 'trial',
+          source: 'hero-form',
+          name: document.getElementById('hl-name').value.trim(),
+          phone: document.getElementById('hl-phone').value.trim(),
+          age: document.getElementById('hl-age').value.trim(),
+          level: document.getElementById('hl-level').value,
+        }, document.getElementById('hl-btn'), document.getElementById('hl-ok'), e.target);
+      });
+
       document.getElementById('enroll-form')?.addEventListener('submit', e => {
         e.preventDefault();
-        const name = document.getElementById('en-name').value.trim();
-        const phone = document.getElementById('en-phone').value.trim();
-        const course = document.getElementById('en-course').value;
-        const msg = encodeURIComponent(`Assalomu alaykum! Bepul 1-sinov darsiga yozilmoqchiman.\nIsm: ${name}\nTel: ${phone}\nYo'nalish: ${course}`);
-        window.open(`https://t.me/sakinatim_bol?text=${msg}`, '_blank', 'noopener');
+        submitCrmLead({
+          kind: 'trial',
+          source: 'bottom-enroll',
+          name: document.getElementById('en-name').value.trim(),
+          phone: document.getElementById('en-phone').value.trim(),
+          level: document.getElementById('en-course').value,
+        }, document.getElementById('en-btn'), document.getElementById('en-ok'), e.target);
+      });
+
+      document.getElementById('book-order-form')?.addEventListener('submit', e => {
+        e.preventDefault();
+        submitCrmLead({
+          kind: 'book',
+          source: 'books-store',
+          book_slug: document.getElementById('ord-slug').value,
+          name: document.getElementById('ord-name').value.trim(),
+          phone: document.getElementById('ord-phone').value.trim(),
+          quantity: parseInt(document.getElementById('ord-qty').value, 10) || 1,
+          address: document.getElementById('ord-addr').value.trim(),
+        }, document.getElementById('ord-btn'), document.getElementById('ord-ok'), e.target);
       });
 
       window.addEventListener('keydown', e => {
         if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); openCmd(); }
-        if (e.key === 'Escape') { closeCmd(); toggleDrawer(false); }
+        if (e.key === 'Escape') { closeCmd(); closeOrderModal(); toggleDrawer(false); }
       });
     });
   </script>
