@@ -1,17 +1,32 @@
 {
-  "name": "Enzo Academy",
-  "short_name": "Enzo",
-  "description": "A1 dan C1 gacha ingliz tili: kunlik darslar, testlar va natijalar",
+  "name": "Husanboy Teacher",
+  "short_name": "Husanboy Teacher",
+  "description": "A1 dan B2 gacha ingliz tili (360 kun): kunlik darslar, testlar va natijalar",
   "lang": "uz",
-  "start_url": "/",
-  "scope": "/",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "orientation": "any",
   "background_color": "#EEF2F8",
   "theme_color": "#0B2A4A",
   "icons": [
-    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ]
 }

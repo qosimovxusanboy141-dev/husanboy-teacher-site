@@ -1,17 +1,155 @@
 <!doctype html>
 <html lang="uz">
   <head>
-    <meta charset="UTF-8" />
+    <meta charset="UTF-8" /><meta name="color-scheme" content="only light">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <title>Husanboy Teacher</title>
-    <meta name="theme-color" content="#0B2A4A" />
-    <link rel="manifest" href="./manifest.webmanifest" />
-    <link rel="icon" type="image/png" sizes="512x512" href="./app-icon.png" />
-    <link rel="apple-touch-icon" href="./app-icon.png" />
-    <script type="module" crossorigin src="./assets/index-TeC_NDdC.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-hezNQX4v.css">
+    <meta name="theme-color" content="#7CCBEE" />
+    <link rel="preload" href="/cabinet/fonts/bg800.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="manifest" href="/cabinet/manifest.webmanifest" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/cabinet/icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="/cabinet/icons/icon-192.png" />
+    <script type="module" crossorigin src="/cabinet/assets/index-D9FkMDgY.js"></script>
+    <link rel="stylesheet" crossorigin href="/cabinet/assets/index-Bg6R5Sew.css">
   </head>
   <body>
     <div id="root"></div>
-  </body>
+    <!-- Kirish manzarasi: intro ham, kirish oynasi ham shu bitta manzaradan foydalanadi. Hamma o'lchamga moslashadi. -->
+    <style>
+      .sahna{position:absolute;inset:0;overflow:hidden;background:linear-gradient(180deg,#7CCBEE 0,#BDE8F6 42%,#EAF8F1 66%,#FFF1CF 82%);--h:38%}
+      .sahna i{position:absolute;display:block;background:center/contain no-repeat}
+      .sahna .quyosh{left:50%;bottom:calc(var(--h)*.5);width:min(120vw,120vh);aspect-ratio:1;transform:translate(-50%,42%);background:radial-gradient(circle,rgba(255,244,196,.95) 0,rgba(255,236,170,.55) 26%,rgba(255,236,170,0) 62%)}
+      .sahna svg{position:absolute;left:0;bottom:-1px;width:100%;height:var(--h)}
+      .sahna .qasr{right:4%;bottom:calc(var(--h)*.62);width:clamp(120px,24vmax,380px);aspect-ratio:630/578;background-image:url(/cabinet/img/kirish_qasr.webp)}
+      .sahna .d1{left:-5%;bottom:calc(var(--h)*.42);width:clamp(120px,22vmax,340px);aspect-ratio:695/822;background-image:url(/cabinet/img/kirish_daraxt.webp)}
+      .sahna .d2{right:-2%;bottom:calc(var(--h)*.3);width:clamp(76px,12vmax,190px);aspect-ratio:1;background-image:url(/cabinet/img/kirish_daraxt2.webp);background-position:center bottom}
+      .sahna .b1,.sahna .b2,.sahna .b3{background-image:url(/cabinet/img/kirish_bulut.webp);aspect-ratio:267/129;animation:suz 26s ease-in-out infinite alternate}
+      .sahna .b1{left:5%;top:9%;width:clamp(90px,15vmax,230px)}
+      .sahna .b2{right:3%;top:18%;width:clamp(110px,18vmax,280px);background-image:url(/cabinet/img/kirish_bulut2.webp);animation-duration:34s;animation-direction:alternate-reverse}
+      .sahna .b3{left:56%;top:4%;width:clamp(60px,9vmax,140px);opacity:.75;animation-duration:42s}
+      @keyframes suz{from{transform:translateX(-14px)}to{transform:translateX(26px)}}
+
+      #intro{position:fixed;inset:0;z-index:2147483000;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;transition:opacity .5s ease,visibility .5s;text-align:center;-webkit-user-select:none;-moz-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+      #intro.kut *{animation-play-state:paused!important}
+      #intro.out{opacity:0;visibility:hidden}
+      #intro .rb{position:relative;width:min(74vw,46vh,440px);aspect-ratio:1;animation:uch 1s cubic-bezier(.2,.75,.25,1) backwards}
+      #intro .rb>div{position:absolute;inset:0;animation:suzib 2.6s 1s ease-in-out infinite}
+      #intro .rb img,#intro .rb video{position:absolute;inset:0;width:100%;height:100%;-o-object-fit:contain;object-fit:contain}
+      #intro .rb video{opacity:0}
+      #intro .rb.jonli video{opacity:1}#intro .rb.jonli img{opacity:0}
+      @keyframes uch{0%{transform:translate(-70vw,34vh) rotate(24deg) scale(.35)}70%{transform:translate(2vw,-2vh) rotate(-5deg) scale(1.04)}100%{transform:none}}
+      @keyframes suzib{50%{transform:translateY(-10px)}}
+      #intro .nm{position:relative;margin:.1em 0 0;padding:0 16px;font-family:"Bricolage Grotesque",Nunito,system-ui,sans-serif;font-weight:800;letter-spacing:-.02em;line-height:1.02;font-size:clamp(34px,min(12vw,9vh),84px);color:#0B5A33;text-shadow:0 2px 0 #fff,0 0 22px rgba(255,255,255,.95)}
+      #intro .nm span{display:inline-block;animation:chiq .55s cubic-bezier(.2,1.5,.4,1) backwards}
+      #intro .nm span:nth-child(1){animation-delay:1.2s}#intro .nm span:nth-child(2){animation-delay:1.5s}
+      @keyframes chiq{from{opacity:0;transform:translateY(.5em) scale(.7)}}
+      #intro .sh{position:relative;width:-moz-fit-content;width:fit-content;margin:12px auto 0;padding:8px 18px;border-radius:999px;background:#fff;color:#0B2A4A;font:700 clamp(15px,min(4.3vw,2.6vh),22px)/1.3 Nunito,system-ui,sans-serif;animation:chiq .5s 1.95s cubic-bezier(.2,1.4,.4,1) backwards}
+      #intro .uz{position:absolute;width:12px;height:12px;border-radius:50%;background:radial-gradient(circle,#fff 0,#FFE58A 45%,rgba(255,229,138,0) 72%);opacity:0;animation:uchq .9s ease-out backwards}
+      @keyframes uchq{0%{opacity:0;transform:none}25%{opacity:1}100%{opacity:0;transform:translate(var(--x),var(--y)) scale(.4)}}
+      @media (orientation:portrait){#intro{padding-bottom:16vh}#intro .sahna{--h:27%}}
+      #intro .sahna{animation:yaqin 1.6s ease-out backwards}
+      @keyframes yaqin{from{transform:scale(1.12)}}
+      /* Keyingi ochilishlar: qisqa, lekin boshi va oxiri bor to'liq harakat */
+      #intro.q .rb{animation:sakra .5s cubic-bezier(.2,1.4,.4,1) backwards}
+      #intro.q .rb>div{animation-delay:.5s}
+      #intro.q .nm span:nth-child(1){animation-delay:.18s}#intro.q .nm span:nth-child(2){animation-delay:.3s}
+      #intro.q .sh{animation-delay:.45s}#intro.q .uz,#intro.q .sahna{animation:none}
+      @keyframes sakra{from{opacity:0;transform:translateY(40px) scale(.8)}}
+      @media (orientation:landscape) and (max-height:520px){
+        #intro{flex-direction:row;gap:2vw}
+        #intro .rb{width:min(40vw,74vh);flex:none}
+        #intro .nm{font-size:min(8vw,17vh);text-align:left}#intro .nm span{display:table}
+        #intro .sh{margin-left:16px}#intro .tx{text-align:left}
+      }
+    </style>
+    <template id="sahnaT"><i class="quyosh"></i><i class="b1"></i><i class="b2"></i><i class="b3"></i><svg viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true"><path fill="#BFE3B4" d="M0 120C140 40 300 60 440 110S760 30 1000 90V300H0Z"/></svg><i class="qasr"></i><svg viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true"><path fill="#93CF8C" d="M0 150C180 90 330 170 520 160S860 70 1000 130V300H0Z"/></svg><i class="d1"></i><i class="d2"></i><svg viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true"><path fill="#63B66B" d="M0 215C200 160 380 235 600 215S880 175 1000 205V300H0Z"/><path fill="#3F9A55" d="M0 268C240 235 480 285 700 262S920 250 1000 258V300H0Z"/></svg></template>
+    <div id="intro" class="kut" aria-hidden="true">
+      <div class="sahna"></div>
+      <div class="rb"><div><img src="/cabinet/img/kirish_robo.webp" alt=""><video muted playsinline loop preload="auto" disablepictureinpicture></video></div></div>
+      <div class="tx"><p class="nm"><span>Husanboy</span> <span>Teacher</span></p><p class="sh">360 kunda A1 dan B2 gacha</p></div>
+    </div>
+    <script>
+      (function(){var el=document.getElementById('intro'),rb=el.querySelector('.rb'),v=el.querySelector('video'),ready=false,ended=false,done=false,seen=false;
+      try{if(sessionStorage.getItem('ht_skip_intro')==='1'){sessionStorage.removeItem('ht_skip_intro');el.remove();document.documentElement.classList.add('kirildi');return}}catch(e){} /* profil almashganda animatsiya takrorlanmaydi */
+      el.querySelector('.sahna').innerHTML=document.getElementById('sahnaT').innerHTML;
+      try{seen=localStorage.getItem('ht_intro_seen')==='1';localStorage.setItem('ht_intro_seen','1')}catch(e){}
+      if(seen)el.classList.add('q');
+      else for(var i=0;i<14;i++){var u=document.createElement('i'),a=i/14*6.283,r=90+i%3*50;u.className='uz';u.style.cssText='left:50%;top:42%;--x:'+Math.round(Math.cos(a)*r)+'px;--y:'+Math.round(Math.sin(a)*r)+'px;animation-delay:'+(1+i%4*.07)+'s';el.appendChild(u)}
+      /* Shaffof video faqat uni to'g'ri ko'rsatadigan brauzerda; qolganida shu rasmning o'zi suzib turadi */
+      var ua=navigator.userAgent,safari=/iPhone|iPad|iPod/.test(ua)||(/Safari/.test(ua)&&!/Chrome|Chromium|Android/.test(ua));
+      if(!safari){v.addEventListener('playing',function(){rb.classList.add('jonli')},{once:true});v.src='/cabinet/img/kirish_robo.webm';try{var p=v.play();if(p&&p.catch)p.catch(function(){})}catch(e){}}
+      var snd=null;function chal(){try{snd=new Audio(seen?'/cabinet/img/kirish_q.mp3':'/cabinet/img/kirish.mp3');snd.volume=.75;var sp=snd.play();if(sp&&sp.catch)sp.catch(function(){snd=null})}catch(e){snd=null}}
+      function fade(){if(!snd)return;var a=snd,k=setInterval(function(){try{a.volume=Math.max(0,a.volume-.06);if(a.volume<=.01){a.pause();clearInterval(k)}}catch(e){clearInterval(k)}},60)}
+      function hide(){if(done)return;done=true;el.classList.add('out');document.documentElement.classList.add('kirildi');fade();setTimeout(function(){v.pause();el.remove()},550)}
+      function chk(){if(ready&&ended)hide()}
+      window.__htReady=function(){ready=true;chk()};
+      /* Rasmlar tayyor bo'lgach harakat, ovoz va vaqt birga boshlanadi (sekin internetda ko'pi bilan 2.5 s kutadi) */
+      var bosh=false;function boshla(){if(bosh||done)return;bosh=true;el.classList.remove('kut');chal();setTimeout(function(){ended=true;chk()},seen?1500:3600)}
+      var kerak=['robo','qasr','daraxt','daraxt2','bulut','bulut2'],qoldi=kerak.length;
+      kerak.forEach(function(n){var m=new Image(),f=function(){if(--qoldi===0)requestAnimationFrame(boshla)};m.src='/cabinet/img/kirish_'+n+'.webp';if(m.decode)m.decode().then(f,f);else{m.onload=m.onerror=f}});
+      setTimeout(boshla,2500);
+      el.addEventListener('click',function(){ended=true;chk()});
+      setTimeout(hide,11000)})();
+    </script>
+  <!-- ===== Muallif haqida: Qosimov Husanboy Madaminjon o'g'li ===== -->
+<style>
+.mh-pill,.mh-card{font-family:"Segoe UI",Roboto,"Noto Sans",system-ui,sans-serif;font-size:clamp(14px,.85vw,20px);box-sizing:border-box}
+.mh-pill *,.mh-card *{box-sizing:border-box}
+.mh-pill{position:fixed;top:1.1em;right:1.1em;z-index:9990;display:flex;align-items:center;gap:.65em;padding:.3em 1.1em .3em .3em;background:#fff;border:0;border-radius:999px;box-shadow:0 .4em 1.4em rgba(0,40,90,.28);color:#0071CF;font-weight:800;font-size:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.mh-pill img{width:2.7em;height:2.7em;border-radius:50%;-o-object-fit:cover;object-fit:cover;-o-object-position:50% 18%;object-position:50% 18%;border:.15em solid #0071CF;display:block}
+.mh-pill.mh-hide{display:none}
+.mh-back{position:fixed;inset:0;z-index:9991;background:rgba(0,20,50,.35);display:none;align-items:flex-start;justify-content:flex-end;padding:4.6em 1.1em 1.1em}
+.mh-back.on{display:flex}
+.mh-card{width:min(27em,100%);background:#fff;border-radius:1.2em;overflow:hidden;box-shadow:0 1.4em 4em rgba(0,0,0,.3);color:#0E1B2B;text-align:left}
+.mh-head{background:#0071CF;color:#fff;display:flex;align-items:center;gap:.6em;padding:.75em 1em;font-weight:800;font-size:1.15em}
+.mh-head svg{width:1.5em;height:1.5em}
+.mh-x{margin-left:auto;width:2em;height:2em;border:0;border-radius:.5em;background:rgba(255,255,255,.15);color:#fff;font-size:1em;font-weight:800;cursor:pointer}
+.mh-body{display:flex;gap:1em;padding:1.1em}
+.mh-photo{width:7.2em;flex:none;align-self:flex-start;border:.2em solid #0071CF;border-radius:.8em;overflow:hidden;background:#fff}
+.mh-photo img{width:100%;height:auto;display:block}
+.mh-info{min-width:0;flex:1}
+.mh-name{color:#0071CF;font-weight:800;font-size:1.2em;line-height:1.2}
+.mh-role{color:#5A6B80;font-size:.95em;margin:.3em 0 .7em}
+.mh-row{display:flex;align-items:center;gap:.55em;background:#E6F1FB;border-radius:.55em;padding:.5em .7em;font-size:.95em;margin-top:.4em;overflow-wrap:anywhere}
+.mh-row svg{width:1.1em;height:1.1em;flex:none;color:#0071CF}
+.mh-foot{background:#F3F6FA;color:#5A6B80;font-size:.8em;line-height:1.45;padding:.8em 1.4em}
+@media print{.mh-pill,.mh-back{display:none!important}}
+</style>
+<button class="mh-pill" id="mhPill" type="button" aria-haspopup="dialog">Muallif haqida</button>
+<div class="mh-back" id="mhBack">
+  <div class="mh-card" role="dialog" aria-modal="true" aria-label="Muallif haqida">
+    <div class="mh-head">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5c2.8-.9 5.6-.6 8.2 1.1v12.2C8.6 17.3 5.8 17 3 17.8V5.5zm18 0c-2.8-.9-5.6-.6-8.2 1.1v12.2c2.6-1.5 5.4-1.8 8.2-1V5.5z"/></svg>
+      Muallif haqida
+      <button class="mh-x" id="mhClose" type="button" aria-label="Yopish">×</button>
+    </div>
+    <div class="mh-body">
+      <div class="mh-info">
+        <div class="mh-name">Qosimov Husanboy Madaminjon o'g'li</div>
+        <div class="mh-role">Ingliz tili o'qituvchisi</div>
+        <div class="mh-row"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.4 3.6 2.9 10.7c-1.1.4-1 1.9.1 2.2l4.6 1.4 1.7 5.4c.2.8 1.2 1 1.7.4l2.6-2.6 4.7 3.5c.6.5 1.5.1 1.7-.6l3.2-15.2c.2-1-.7-1.8-1.8-1.6zM9.9 14.4l-.4 3.4-1.2-3.9 9.2-5.9-7.6 6.4z"/></svg>Telegram: @Qosimov_Xusanboy</div>
+        <div class="mh-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg>Instagram: xusanboy__qosimov</div>
+        <div class="mh-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>+998 88 997 77 46</div>
+      </div>
+    </div>
+    <div class="mh-foot">© <span id="mhYear">2026</span> Qosimov Husanboy. Barcha huquqlar himoyalangan. Muallif ruxsatisiz nusxalash, tarqatish yoki sotish taqiqlanadi.</div>
+  </div>
+</div>
+<script>
+(function(){
+  var back=document.getElementById("mhBack"), pill=document.getElementById("mhPill");
+  document.getElementById("mhYear").textContent=new Date().getFullYear();
+  function open(){back.classList.add("on");}
+  function close(){back.classList.remove("on");}
+  pill.addEventListener("click",open);
+  document.getElementById("mhClose").addEventListener("click",close);
+  back.addEventListener("click",function(e){if(e.target===back)close();});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape")close();});
+  // Boshqa kod uchun: window.muallif.open(), .close(), .pill(true|false)
+  window.muallif={open:open,close:close,pill:function(v){pill.classList.toggle("mh-hide",!v);}};
+})();
+</script>
+<!-- ===== /Muallif haqida ===== -->
+
+</body>
 </html>
