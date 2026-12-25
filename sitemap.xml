@@ -16,6 +16,12 @@
     </image:image>
   </url>
   <url>
+    <loc>https://husanboyteacher.uz/kitoblar/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
     <loc>https://husanboyteacher.uz/cabinet/</loc>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
