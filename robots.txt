@@ -3,4 +3,4 @@ Allow: /
 Disallow: /cabinet/kurs/
 Disallow: /cabinet/kids/
 
-Sitemap: https://qosimovxusanboy141-dev.github.io/husanboy-teacher-site/sitemap.xml
+Sitemap: https://husanboyteacher.uz/sitemap.xml
