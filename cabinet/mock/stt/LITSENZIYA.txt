@@ -1,0 +1,2 @@
+Vosk (https://alphacephei.com/vosk) va vosk-browser: Apache License 2.0
+Model: vosk-model-small-en-us-0.15, Apache License 2.0

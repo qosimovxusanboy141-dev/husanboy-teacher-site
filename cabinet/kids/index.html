@@ -580,7 +580,7 @@ function stMissing(){
     const opts=shuffle([right,...shuffle(ABC.filter(c=>c!==right&&!lw.includes(c))).slice(0,2)]);
     setBubble('Yetishmagan harfni toping.');
     main.innerHTML=`<div class="card"><h2>Yetishmagan harf ${i+1}/${ws.length}</h2>${w.e?`<div class="big-emoji" style="font-size:64px" aria-hidden="true">${w.e}</div>`:''}
-    <div class="word" id="pat" style="letter-spacing:8px">${lw.split('').map((c,k)=>k===pos?'_':c).join(' ')}</div><div class="uz">${esc(w.uz)}</div>
+    <div class="word" id="pat" style="letter-spacing:${lw.length>5?1:8}px;font-size:${Math.max(18,Math.min(40,Math.floor(270/lw.length)))}px${lw.includes(' ')?'':';white-space:nowrap'}">${lw.split('').map((c,k)=>k===pos?'_':c).join(' ')}</div><div class="uz">${esc(w.uz)}</div>
     <div class="grid3" id="opts">${opts.map(o=>`<button class="opt txt" type="button" data-l="${o}">${o}</button>`).join('')}</div><div class="msg" id="msg" role="status"></div></div>`;
     let done=false;
     $('opts').onclick=e=>{const b=e.target.closest('.opt');if(!b||done||b.classList.contains('bad'))return;
@@ -914,4 +914,6 @@ function probe(list,i){if(i>=list.length)return;var im=new Image();im.onload=fun
 function init(){probe(CFG.bases||['robo/'],0)}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 })();
-</script></body></html>
+</script><script>/* dars ochiq paytida ilova paneli va e'lonlar yashiriladi */
+(function(){const b=document.getElementById('back');if(!b)return;let last;const f=()=>{const on=!b.classList.contains('hide');if(on!==last){last=on;document.body.classList.toggle('ez-dars',on);if(parent!==window)parent.postMessage({enzo:'full',on},'*')}};new MutationObserver(f).observe(b,{attributes:true,attributeFilter:['class']});f()})();</script>
+<style id="ez-past">body.ez-dars #robo.mini{display:none!important}@media (max-height:700px){body.ez-dars .card{padding:8px 12px!important;margin-bottom:8px}body.ez-dars .card h2{font-size:18px}body.ez-dars .hint{font-size:13px;line-height:1.35;margin:2px 0}body.ez-dars #robo{display:none!important}}@media (max-height:600px){body.ez-dars .hint{display:none}body.ez-dars .big-emoji{font-size:56px;margin:0}body.ez-dars .big-emoji .kic{width:56px!important;height:56px!important}body.ez-dars .bubble{min-height:0;padding:8px 12px 8px 62px;font-size:15px}body.ez-dars .card .kic{max-height:56px}body.ez-dars .tile{min-height:48px!important;height:48px!important;font-size:22px!important;padding:4px 10px}body.ez-dars .bubble::before{width:30px;height:30px;left:12px}body.ez-dars .bubble{padding-left:50px}body.ez-dars .tile-row{gap:6px;margin:6px 0}body.ez-dars #ans{min-height:52px!important;font-size:28px!important;margin-bottom:8px!important}body.ez-dars #tl{gap:8px;grid-template-columns:repeat(4,1fr)!important}body.ez-dars #tl>*{min-height:52px!important;height:52px!important;font-size:26px!important;padding:0!important}}</style></body></html>
